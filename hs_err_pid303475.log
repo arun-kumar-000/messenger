@@ -1,0 +1,1236 @@
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  SIGSEGV (0xb) at pc=0x0000000000002306, pid=303475, tid=303544
+#
+# JRE version: OpenJDK Runtime Environment Temurin-17.0.5+8 (17.0.5+8) (build 17.0.5+8)
+# Java VM: OpenJDK 64-Bit Server VM Temurin-17.0.5+8 (17.0.5+8, mixed mode, tiered, compressed oops, compressed class ptrs, g1 gc, linux-amd64)
+# Problematic frame:
+# C  0x0000000000002306
+#
+# Core dump will be written. Default location: Core dumps may be processed with "/usr/share/apport/apport -p%p -s%s -c%c -d%d -P%P -u%u -g%g -- %E" (or dumping to /home/mdi-android-1/Documents/Backup/MDI Messenger/MdiMessenger_1/core.303475)
+#
+# If you would like to submit a bug report, please visit:
+#   https://github.com/adoptium/adoptium-support/issues
+# The crash happened outside the Java Virtual Machine in native code.
+# See problematic frame for where to report the bug.
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -Dfile.encoding=UTF-8 -XX:+ShowCodeDetailsInExceptionMessages mdimessenger.MdiMessenger
+
+Host: Intel(R) Core(TM) i3-3220 CPU @ 3.30GHz, 4 cores, 7G, Ubuntu 20.04.6 LTS
+Time: Wed Mar  5 09:33:46 2025 +0530 elapsed time: 47.535612 seconds (0d 0h 0m 47s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x00007f763c8f6950):  JavaThread "JNativeHook Hook Thread" [_thread_in_native, id=303544, stack(0x00007f7614081000,0x00007f7614182000)]
+
+Stack: [0x00007f7614081000,0x00007f7614182000],  sp=0x00007f76141807f8,  free space=1021k
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+C  0x0000000000002306
+
+Java frames: (J=compiled Java code, j=interpreted, Vv=VM code)
+j  org.jnativehook.GlobalScreen$NativeHookThread.enable()V+0
+j  org.jnativehook.GlobalScreen$NativeHookThread.run()V+6
+v  ~StubRoutines::call_stub
+
+siginfo: si_signo: 11 (SIGSEGV), si_code: 1 (SEGV_MAPERR), si_addr: 0x0000000000002306
+
+Register to memory mapping:
+
+RAX=0x0000000019955998 is an unknown value
+RBX=0x00007f75a4001020 points into unknown readable memory: 0x0000000000000000 | 00 00 00 00 00 00 00 00
+RCX=0x00007f75a401ade8 points into unknown readable memory: 0x00007f75a401aee0 | e0 ae 01 a4 75 7f 00 00
+RDX=0x00007f76141808c0 is pointing into the stack for thread: 0x00007f763c8f6950
+RSP=0x00007f76141807f8 is pointing into the stack for thread: 0x00007f763c8f6950
+RBP=0x00007f75a401adf4 points into unknown readable memory: 01 00 00 00
+RSI=0x0 is NULL
+RDI=
+[error occurred during error reporting (printing register info), id 0xb, SIGSEGV (0xb) at pc=0x00007f7643ed97ce]
+
+Registers:
+RAX=0x0000000019955998, RBX=0x00007f75a4001020, RCX=0x00007f75a401ade8, RDX=0x00007f76141808c0
+RSP=0x00007f76141807f8, RBP=0x00007f75a401adf4, RSI=0x0000000000000000, RDI=0x00007f76145f6770
+R8 =0x0000000000000000, R9 =0x0000000000000009, R10=0x00007f75a401aee0, R11=0x0000000000000000
+R12=0x00007f75a401ade8, R13=0x0000000000000024, R14=0x0000000000000020, R15=0x00007f76141808c0
+RIP=0x0000000000002306, EFLAGS=0x0000000000010246, CSGSFS=0x002b000000000033, ERR=0x0000000000000014
+  TRAPNO=0x000000000000000e
+
+Top of Stack: (sp=0x00007f76141807f8)
+0x00007f76141807f8:   00007f76143eee1a 00007f75a4010170
+0x00007f7614180808:   00007f762473f924 0000000000000000
+0x00007f7614180818:   00007f75a400de60 00007f762475ef00
+0x00007f7614180828:   00007f75a401adf4 00007f75a401ade8 
+
+Instructions: (pc=0x0000000000002306)
+0x0000000000002206:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x0000000000002216:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x0000000000002226:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x0000000000002236:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x0000000000002246:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x0000000000002256:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x0000000000002266:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x0000000000002276:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x0000000000002286:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x0000000000002296:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x00000000000022a6:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x00000000000022b6:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x00000000000022c6:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x00000000000022d6:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x00000000000022e6:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x00000000000022f6:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x0000000000002306:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x0000000000002316:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x0000000000002326:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x0000000000002336:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x0000000000002346:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x0000000000002356:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x0000000000002366:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x0000000000002376:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x0000000000002386:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x0000000000002396:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x00000000000023a6:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x00000000000023b6:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x00000000000023c6:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x00000000000023d6:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x00000000000023e6:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??
+0x00000000000023f6:   ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? 
+
+
+Stack slot to memory mapping:
+stack at sp + 0 slots: 
+[error occurred during error reporting (inspecting top of stack), id 0xb, SIGSEGV (0xb) at pc=0x00007f7643ed97ce]
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x00007f75cc007fd0, length=19, elements={
+0x00007f763c18ad60, 0x00007f763c18c3b0, 0x00007f763c1c2590, 0x00007f763c1c3940,
+0x00007f763c1b8200, 0x00007f763c1b9800, 0x00007f763c1bace0, 0x00007f763c1bc150,
+0x00007f763c2399a0, 0x00007f763c2426f0, 0x00007f763c30c6f0, 0x00007f763c4c4830,
+0x00007f763c557180, 0x00007f763c723340, 0x00007f763c723d80, 0x00007f763c889430,
+0x00007f763c8f6950, 0x00007f763c025db0, 0x00007f75a401b4b0
+}
+
+Java Threads: ( => current thread )
+  0x00007f763c18ad60 JavaThread "Reference Handler" daemon [_thread_blocked, id=303492, stack(0x00007f76409c7000,0x00007f7640ac8000)]
+  0x00007f763c18c3b0 JavaThread "Finalizer" daemon [_thread_blocked, id=303493, stack(0x00007f76408c6000,0x00007f76409c7000)]
+  0x00007f763c1c2590 JavaThread "Signal Dispatcher" daemon [_thread_blocked, id=303494, stack(0x00007f7640255000,0x00007f7640356000)]
+  0x00007f763c1c3940 JavaThread "Service Thread" daemon [_thread_blocked, id=303495, stack(0x00007f7640154000,0x00007f7640255000)]
+  0x00007f763c1b8200 JavaThread "Monitor Deflation Thread" daemon [_thread_blocked, id=303496, stack(0x00007f7640053000,0x00007f7640154000)]
+  0x00007f763c1b9800 JavaThread "C2 CompilerThread0" daemon [_thread_blocked, id=303497, stack(0x00007f76252ff000,0x00007f7625400000)]
+  0x00007f763c1bace0 JavaThread "C1 CompilerThread0" daemon [_thread_blocked, id=303498, stack(0x00007f76251fe000,0x00007f76252ff000)]
+  0x00007f763c1bc150 JavaThread "Sweeper thread" daemon [_thread_blocked, id=303499, stack(0x00007f76250fd000,0x00007f76251fe000)]
+  0x00007f763c2399a0 JavaThread "Notification Thread" daemon [_thread_blocked, id=303500, stack(0x00007f7624ffc000,0x00007f76250fd000)]
+  0x00007f763c2426f0 JavaThread "Common-Cleaner" daemon [_thread_blocked, id=303502, stack(0x00007f7624df9000,0x00007f7624efa000)]
+  0x00007f763c30c6f0 JavaThread "Java2D Disposer" daemon [_thread_blocked, id=303506, stack(0x00007f762435a000,0x00007f762445b000)]
+  0x00007f763c4c4830 JavaThread "AWT-XAWT" daemon [_thread_in_native, id=303510, stack(0x00007f7624145000,0x00007f7624246000)]
+  0x00007f763c557180 JavaThread "Abandoned connection cleanup thread" daemon [_thread_blocked, id=303511, stack(0x00007f7624044000,0x00007f7624145000)]
+  0x00007f763c723340 JavaThread "AWT-Shutdown" [_thread_blocked, id=303524, stack(0x00007f76147f9000,0x00007f76148fa000)]
+  0x00007f763c723d80 JavaThread "AWT-EventQueue-0" [_thread_blocked, id=303525, stack(0x00007f76146f8000,0x00007f76147f9000)]
+  0x00007f763c889430 JavaThread "TimerQueue" daemon [_thread_blocked, id=303538, stack(0x00007f76156ff000,0x00007f7615800000)]
+=>0x00007f763c8f6950 JavaThread "JNativeHook Hook Thread" [_thread_in_native, id=303544, stack(0x00007f7614081000,0x00007f7614182000)]
+  0x00007f763c025db0 JavaThread "DestroyJavaVM" [_thread_blocked, id=303481, stack(0x00007f76427df000,0x00007f76428e0000)]
+  0x00007f75a401b4b0 JavaThread "JNativeHook Dispatch Thread" daemon [_thread_blocked, id=303547, stack(0x00007f75af6ff000,0x00007f75af800000)]
+
+Other Threads:
+  0x00007f763c13ba00 VMThread "VM Thread" [stack: 0x00007f7640aca000,0x00007f7640bca000] [id=303491]
+  0x00007f763c1cd690 WatcherThread [stack: 0x00007f7624efc000,0x00007f7624ffc000] [id=303501]
+  0x00007f763c07eb80 GCTaskThread "GC Thread#0" [stack: 0x00007f76414ff000,0x00007f76415ff000] [id=303482]
+  0x00007f760c0050c0 GCTaskThread "GC Thread#1" [stack: 0x00007f76154fe000,0x00007f76155fe000] [id=303520]
+  0x00007f760c00b290 GCTaskThread "GC Thread#2" [stack: 0x00007f7614b00000,0x00007f7614c00000] [id=303521]
+  0x00007f760c00bc20 GCTaskThread "GC Thread#3" [stack: 0x00007f76149fe000,0x00007f7614afe000] [id=303522]
+  0x00007f763c08f620 ConcurrentGCThread "G1 Main Marker" [stack: 0x00007f76413fd000,0x00007f76414fd000] [id=303483]
+  0x00007f763c090580 ConcurrentGCThread "G1 Conc#0" [stack: 0x00007f76412fb000,0x00007f76413fb000] [id=303485]
+  0x00007f763c0f4c70 ConcurrentGCThread "G1 Refine#0" [stack: 0x00007f7640df5000,0x00007f7640ef5000] [id=303487]
+  0x00007f7610000d30 ConcurrentGCThread "G1 Refine#1" [stack: 0x00007f76148fc000,0x00007f76149fc000] [id=303523]
+  0x00007f763c0f5b60 ConcurrentGCThread "G1 Service" [stack: 0x00007f7640cf3000,0x00007f7640df3000] [id=303488]
+
+Threads with active compile tasks:
+
+VM state: not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap address: 0x0000000085a00000, size: 1958 MB, Compressed Oops mode: 32-bit
+
+CDS archive(s) not mapped
+Compressed class space mapped at: 0x0000000100000000-0x0000000140000000, reserved size: 1073741824
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 3, Narrow klass range: 0x140000000
+
+GC Precious Log:
+ CPUs: 4 total, 4 available
+ Memory: 7825M
+ Large Page Support: Disabled
+ NUMA Support: Disabled
+ Compressed Oops: Enabled (32-bit)
+ Heap Region Size: 1M
+ Heap Min Capacity: 8M
+ Heap Initial Capacity: 124M
+ Heap Max Capacity: 1958M
+ Pre-touch: Disabled
+ Parallel Workers: 4
+ Concurrent Workers: 1
+ Concurrent Refinement Workers: 4
+ Periodic GC: Disabled
+
+Heap:
+ garbage-first heap   total 24576K, used 11499K [0x0000000085a00000, 0x0000000100000000)
+  region size 1024K, 6 young (6144K), 1 survivors (1024K)
+ Metaspace       used 29172K, committed 29440K, reserved 1081344K
+  class space    used 2954K, committed 3072K, reserved 1048576K
+
+Heap Regions: E=young(eden), S=young(survivor), O=old, HS=humongous(starts), HC=humongous(continues), CS=collection set, F=free, OA=open archive, CA=closed archive, TAMS=top-at-mark-start (previous, next)
+|   0|0x0000000085a00000, 0x0000000085b00000, 0x0000000085b00000|100%| O|  |TAMS 0x0000000085b00000, 0x0000000085a00000| Untracked 
+|   1|0x0000000085b00000, 0x0000000085c00000, 0x0000000085c00000|100%| O|  |TAMS 0x0000000085c00000, 0x0000000085b00000| Untracked 
+|   2|0x0000000085c00000, 0x0000000085d00000, 0x0000000085d00000|100%| O|  |TAMS 0x0000000085c18000, 0x0000000085c00000| Untracked 
+|   3|0x0000000085d00000, 0x0000000085e00000, 0x0000000085e00000|100%| O|  |TAMS 0x0000000085d00000, 0x0000000085d00000| Untracked 
+|   4|0x0000000085e00000, 0x0000000085e3ac00, 0x0000000085f00000| 22%| O|  |TAMS 0x0000000085e00000, 0x0000000085e00000| Untracked 
+|   5|0x0000000085f00000, 0x0000000086000000, 0x0000000086000000|100%| O|  |TAMS 0x0000000085f00000, 0x0000000085f00000| Untracked 
+|   6|0x0000000086000000, 0x0000000086100000, 0x0000000086100000|100%| O|  |TAMS 0x0000000086000000, 0x0000000086000000| Untracked 
+|   7|0x0000000086100000, 0x0000000086100000, 0x0000000086200000|  0%| F|  |TAMS 0x0000000086100000, 0x0000000086100000| Untracked 
+|   8|0x0000000086200000, 0x0000000086200000, 0x0000000086300000|  0%| F|  |TAMS 0x0000000086200000, 0x0000000086200000| Untracked 
+|   9|0x0000000086300000, 0x0000000086300000, 0x0000000086400000|  0%| F|  |TAMS 0x0000000086300000, 0x0000000086300000| Untracked 
+|  10|0x0000000086400000, 0x0000000086400000, 0x0000000086500000|  0%| F|  |TAMS 0x0000000086400000, 0x0000000086400000| Untracked 
+|  11|0x0000000086500000, 0x0000000086500000, 0x0000000086600000|  0%| F|  |TAMS 0x0000000086500000, 0x0000000086500000| Untracked 
+|  12|0x0000000086600000, 0x0000000086600000, 0x0000000086700000|  0%| F|  |TAMS 0x0000000086600000, 0x0000000086600000| Untracked 
+|  13|0x0000000086700000, 0x0000000086700000, 0x0000000086800000|  0%| F|  |TAMS 0x0000000086700000, 0x0000000086700000| Untracked 
+|  14|0x0000000086800000, 0x0000000086800000, 0x0000000086900000|  0%| F|  |TAMS 0x0000000086800000, 0x0000000086800000| Untracked 
+|  15|0x0000000086900000, 0x0000000086a00000, 0x0000000086a00000|100%| S|CS|TAMS 0x0000000086900000, 0x0000000086900000| Complete 
+|  16|0x0000000086a00000, 0x0000000086a00000, 0x0000000086b00000|  0%| F|  |TAMS 0x0000000086a00000, 0x0000000086a00000| Untracked 
+|  17|0x0000000086b00000, 0x0000000086b00000, 0x0000000086c00000|  0%| F|  |TAMS 0x0000000086b00000, 0x0000000086b00000| Untracked 
+|  18|0x0000000086c00000, 0x0000000086c00000, 0x0000000086d00000|  0%| F|  |TAMS 0x0000000086c00000, 0x0000000086c00000| Untracked 
+|  19|0x0000000086d00000, 0x0000000086d18678, 0x0000000086e00000|  9%| E|  |TAMS 0x0000000086d00000, 0x0000000086d00000| Complete 
+|  20|0x0000000086e00000, 0x0000000086f00000, 0x0000000086f00000|100%| E|CS|TAMS 0x0000000086e00000, 0x0000000086e00000| Complete 
+|  21|0x0000000086f00000, 0x0000000087000000, 0x0000000087000000|100%| E|CS|TAMS 0x0000000086f00000, 0x0000000086f00000| Complete 
+| 121|0x000000008d300000, 0x000000008d400000, 0x000000008d400000|100%| E|CS|TAMS 0x000000008d300000, 0x000000008d300000| Complete 
+| 123|0x000000008d500000, 0x000000008d600000, 0x000000008d600000|100%| E|CS|TAMS 0x000000008d500000, 0x000000008d500000| Complete 
+
+Card table byte_map: [0x00007f7641a14000,0x00007f7641de7000] _byte_map_base: 0x00007f76415e7000
+
+Marking Bits (Prev, Next): (CMBitMap*) 0x00007f763c07f640, (CMBitMap*) 0x00007f763c07f600
+ Prev Bits: [0x00007f7625c71000, 0x00007f7627b09000)
+ Next Bits: [0x00007f7627b09000, 0x00007f76299a1000)
+
+Polling page: 0x00007f7643fcd000
+
+Metaspace:
+
+Usage:
+  Non-class:     25.60 MB used.
+      Class:      2.89 MB used.
+       Both:     28.49 MB used.
+
+Virtual space:
+  Non-class space:       32.00 MB reserved,      25.75 MB ( 80%) committed,  4 nodes.
+      Class space:        1.00 GB reserved,       3.00 MB ( <1%) committed,  1 nodes.
+             Both:        1.03 GB reserved,      28.75 MB (  3%) committed. 
+
+Chunk freelists:
+   Non-Class:  2.23 MB
+       Class:  1.03 MB
+        Both:  3.27 MB
+
+MaxMetaspaceSize: unlimited
+CompressedClassSpaceSize: 1.00 GB
+Initial GC threshold: 21.00 MB
+Current GC threshold: 35.25 MB
+CDS: off
+MetaspaceReclaimPolicy: balanced
+ - commit_granule_bytes: 65536.
+ - commit_granule_words: 8192.
+ - virtual_space_node_default_size: 1048576.
+ - enlarge_chunks_in_place: 1.
+ - new_chunks_are_fully_committed: 0.
+ - uncommit_free_chunks: 1.
+ - use_allocation_guard: 0.
+ - handle_deallocations: 1.
+
+
+Internal statistics:
+
+num_allocs_failed_limit: 3.
+num_arena_births: 174.
+num_arena_deaths: 0.
+num_vsnodes_births: 5.
+num_vsnodes_deaths: 0.
+num_space_committed: 460.
+num_space_uncommitted: 0.
+num_chunks_returned_to_freelist: 3.
+num_chunks_taken_from_freelist: 392.
+num_chunk_merges: 0.
+num_chunk_splits: 235.
+num_chunks_enlarged: 148.
+num_purges: 0.
+num_inconsistent_stats: 0.
+
+CodeHeap 'non-profiled nmethods': size=120032Kb used=1132Kb max_used=1132Kb free=118899Kb
+ bounds [0x00007f7631469000, 0x00007f76316d9000, 0x00007f76389a1000]
+CodeHeap 'profiled nmethods': size=120028Kb used=6054Kb max_used=6054Kb free=113974Kb
+ bounds [0x00007f7629f32000, 0x00007f762a522000, 0x00007f7631469000]
+CodeHeap 'non-nmethods': size=5700Kb used=1428Kb max_used=1463Kb free=4271Kb
+ bounds [0x00007f76299a1000, 0x00007f7629c11000, 0x00007f7629f32000]
+ total_blobs=3847 nmethods=3041 adapters=718
+ compilation: enabled
+              stopped_count=0, restarted_count=0
+ full_count=0
+
+Compilation events (20 events):
+Event: 38.329 Thread 0x00007f763c1bace0 nmethod 3034 0x00007f762a515790 code [0x00007f762a515980, 0x00007f762a515f80]
+Event: 38.329 Thread 0x00007f763c1bace0 3035       3       sun.nio.fs.NativeBuffers::copyCStringToNativeBuffer (67 bytes)
+Event: 38.329 Thread 0x00007f763c1bace0 nmethod 3035 0x00007f762a516190 code [0x00007f762a516340, 0x00007f762a516580]
+Event: 38.329 Thread 0x00007f763c1bace0 3036       3       sun.nio.fs.NativeBuffer::release (5 bytes)
+Event: 38.329 Thread 0x00007f763c1bace0 nmethod 3036 0x00007f762a516710 code [0x00007f762a5168c0, 0x00007f762a5169e0]
+Event: 38.329 Thread 0x00007f763c1bace0 3037       3       sun.nio.fs.NativeBuffers::releaseNativeBuffer (97 bytes)
+Event: 38.330 Thread 0x00007f763c1bace0 nmethod 3037 0x00007f762a516a90 code [0x00007f762a516d80, 0x00007f762a517ff0]
+Event: 38.330 Thread 0x00007f763c1bace0 3038       3       sun.awt.shell.ShellFolder::getShellFolder (55 bytes)
+Event: 38.332 Thread 0x00007f763c1bace0 nmethod 3038 0x00007f762a518510 code [0x00007f762a5187a0, 0x00007f762a5196e0]
+Event: 38.332 Thread 0x00007f763c1bace0 3039       3       java.nio.file.Paths::get (6 bytes)
+Event: 38.332 Thread 0x00007f763c1bace0 nmethod 3039 0x00007f762a519b10 code [0x00007f762a519ce0, 0x00007f762a51a1a0]
+Event: 38.332 Thread 0x00007f763c1bace0 3040       3       java.nio.file.Path::of (9 bytes)
+Event: 38.332 Thread 0x00007f763c1bace0 nmethod 3040 0x00007f762a51a390 code [0x00007f762a51a560, 0x00007f762a51a9c0]
+Event: 38.332 Thread 0x00007f763c1bace0 3028       3       javax.swing.JViewport::getView (17 bytes)
+Event: 38.333 Thread 0x00007f763c1bace0 nmethod 3028 0x00007f762a51ab90 code [0x00007f762a51ada0, 0x00007f762a51b570]
+Event: 38.398 Thread 0x00007f763c1b9800 nmethod 3022 0x00007f763157f210 code [0x00007f763157f560, 0x00007f7631581f58]
+Event: 38.398 Thread 0x00007f763c1b9800 3029       4       java.nio.Buffer::remaining (20 bytes)
+Event: 38.399 Thread 0x00007f763c1b9800 nmethod 3029 0x00007f7631583c90 code [0x00007f7631583e00, 0x00007f7631583e98]
+Event: 38.399 Thread 0x00007f763c1b9800 3013       4       javax.swing.RepaintManager::currentManager (37 bytes)
+Event: 38.399 Thread 0x00007f763c1b9800 nmethod 3013 0x00007f7631583f90 code [0x00007f7631584120, 0x00007f76315841e8]
+
+GC Heap History (10 events):
+Event: 1.501 GC heap before
+{Heap before GC invocations=0 (full 0):
+ garbage-first heap   total 126976K, used 12288K [0x0000000085a00000, 0x0000000100000000)
+  region size 1024K, 13 young (13312K), 0 survivors (0K)
+ Metaspace       used 18717K, committed 18944K, reserved 1073152K
+  class space    used 1809K, committed 1920K, reserved 1048576K
+}
+Event: 1.508 GC heap after
+{Heap after GC invocations=1 (full 0):
+ garbage-first heap   total 126976K, used 4192K [0x0000000085a00000, 0x0000000100000000)
+  region size 1024K, 2 young (2048K), 2 survivors (2048K)
+ Metaspace       used 18717K, committed 18944K, reserved 1073152K
+  class space    used 1809K, committed 1920K, reserved 1048576K
+}
+Event: 1.647 GC heap before
+{Heap before GC invocations=1 (full 0):
+ garbage-first heap   total 126976K, used 5216K [0x0000000085a00000, 0x0000000100000000)
+  region size 1024K, 4 young (4096K), 2 survivors (2048K)
+ Metaspace       used 21324K, committed 21504K, reserved 1073152K
+  class space    used 2126K, committed 2240K, reserved 1048576K
+}
+Event: 1.651 GC heap after
+{Heap after GC invocations=2 (full 0):
+ garbage-first heap   total 126976K, used 4872K [0x0000000085a00000, 0x0000000100000000)
+  region size 1024K, 1 young (1024K), 1 survivors (1024K)
+ Metaspace       used 21324K, committed 21504K, reserved 1073152K
+  class space    used 2126K, committed 2240K, reserved 1048576K
+}
+Event: 2.111 GC heap before
+{Heap before GC invocations=3 (full 0):
+ garbage-first heap   total 24576K, used 13064K [0x0000000085a00000, 0x0000000100000000)
+  region size 1024K, 11 young (11264K), 1 survivors (1024K)
+ Metaspace       used 24576K, committed 24832K, reserved 1073152K
+  class space    used 2554K, committed 2688K, reserved 1048576K
+}
+Event: 2.116 GC heap after
+{Heap after GC invocations=4 (full 0):
+ garbage-first heap   total 24576K, used 5720K [0x0000000085a00000, 0x0000000100000000)
+  region size 1024K, 2 young (2048K), 2 survivors (2048K)
+ Metaspace       used 24576K, committed 24832K, reserved 1073152K
+  class space    used 2554K, committed 2688K, reserved 1048576K
+}
+Event: 2.124 GC heap before
+{Heap before GC invocations=4 (full 0):
+ garbage-first heap   total 24576K, used 6744K [0x0000000085a00000, 0x0000000100000000)
+  region size 1024K, 3 young (3072K), 2 survivors (2048K)
+ Metaspace       used 24585K, committed 24832K, reserved 1073152K
+  class space    used 2555K, committed 2688K, reserved 1048576K
+}
+Event: 2.130 GC heap after
+{Heap after GC invocations=5 (full 0):
+ garbage-first heap   total 24576K, used 5672K [0x0000000085a00000, 0x0000000100000000)
+  region size 1024K, 1 young (1024K), 1 survivors (1024K)
+ Metaspace       used 24585K, committed 24832K, reserved 1073152K
+  class space    used 2555K, committed 2688K, reserved 1048576K
+}
+Event: 2.767 GC heap before
+{Heap before GC invocations=5 (full 0):
+ garbage-first heap   total 24576K, used 11816K [0x0000000085a00000, 0x0000000100000000)
+  region size 1024K, 8 young (8192K), 1 survivors (1024K)
+ Metaspace       used 27415K, committed 27584K, reserved 1081344K
+  class space    used 2835K, committed 2944K, reserved 1048576K
+}
+Event: 2.770 GC heap after
+{Heap after GC invocations=6 (full 0):
+ garbage-first heap   total 24576K, used 7403K [0x0000000085a00000, 0x0000000100000000)
+  region size 1024K, 1 young (1024K), 1 survivors (1024K)
+ Metaspace       used 27415K, committed 27584K, reserved 1081344K
+  class space    used 2835K, committed 2944K, reserved 1048576K
+}
+
+Dll operation events (11 events):
+Event: 0.014 Loaded shared library /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libjava.so
+Event: 0.524 Loaded shared library /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libnio.so
+Event: 0.528 Loaded shared library /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libjimage.so
+Event: 0.537 Loaded shared library /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libawt.so
+Event: 0.543 Loaded shared library /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libawt_xawt.so
+Event: 0.586 Loaded shared library /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libfontmanager.so
+Event: 0.610 Loaded shared library /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libnet.so
+Event: 0.754 Loaded shared library /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libzip.so
+Event: 0.945 Loaded shared library /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libverify.so
+Event: 1.169 Loaded shared library /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libextnet.so
+Event: 2.790 Loaded shared library /tmp/libJNativeHook-2.0.1.so
+
+Deoptimization events (20 events):
+Event: 3.515 Thread 0x00007f763c723d80 DEOPT PACKING pc=0x00007f762a39088a sp=0x00007f76147f5590
+Event: 3.515 Thread 0x00007f763c723d80 DEOPT UNPACKING pc=0x00007f76299f382f sp=0x00007f76147f4938 mode 0
+Event: 3.534 Thread 0x00007f763c723d80 DEOPT PACKING pc=0x00007f762a38e9c0 sp=0x00007f76147f5500
+Event: 3.534 Thread 0x00007f763c723d80 DEOPT UNPACKING pc=0x00007f76299f382f sp=0x00007f76147f49b0 mode 0
+Event: 3.581 Thread 0x00007f763c723d80 Uncommon trap: trap_request=0xffffff45 fr.pc=0x00007f7631502d18 relative=0x0000000000000d98
+Event: 3.581 Thread 0x00007f763c723d80 Uncommon trap: reason=unstable_if action=reinterpret pc=0x00007f7631502d18 method=sun.awt.SunToolkit.isInstanceOf(Ljava/lang/Class;Ljava/lang/String;)Z @ 14 c2
+Event: 3.581 Thread 0x00007f763c723d80 DEOPT PACKING pc=0x00007f7631502d18 sp=0x00007f76147f6750
+Event: 3.581 Thread 0x00007f763c723d80 DEOPT UNPACKING pc=0x00007f76299f3099 sp=0x00007f76147f6720 mode 2
+Event: 3.583 Thread 0x00007f763c723d80 Uncommon trap: trap_request=0xffffffde fr.pc=0x00007f763151c60c relative=0x000000000000052c
+Event: 3.583 Thread 0x00007f763c723d80 Uncommon trap: reason=class_check action=maybe_recompile pc=0x00007f763151c60c method=sun.util.logging.PlatformLogger.isLoggable(Lsun/util/logging/PlatformLogger$Level;)Z @ 17 c2
+Event: 3.583 Thread 0x00007f763c723d80 DEOPT PACKING pc=0x00007f763151c60c sp=0x00007f76147f6e50
+Event: 3.583 Thread 0x00007f763c723d80 DEOPT UNPACKING pc=0x00007f76299f3099 sp=0x00007f76147f6e28 mode 2
+Event: 3.611 Thread 0x00007f763c723d80 Uncommon trap: trap_request=0xffffffde fr.pc=0x00007f763151c60c relative=0x000000000000052c
+Event: 3.611 Thread 0x00007f763c723d80 Uncommon trap: reason=class_check action=maybe_recompile pc=0x00007f763151c60c method=sun.util.logging.PlatformLogger.isLoggable(Lsun/util/logging/PlatformLogger$Level;)Z @ 17 c2
+Event: 3.611 Thread 0x00007f763c723d80 DEOPT PACKING pc=0x00007f763151c60c sp=0x00007f76147f6a20
+Event: 3.611 Thread 0x00007f763c723d80 DEOPT UNPACKING pc=0x00007f76299f3099 sp=0x00007f76147f69f8 mode 2
+Event: 3.649 Thread 0x00007f763c723d80 DEOPT PACKING pc=0x00007f762a3a9c21 sp=0x00007f76147f5ab0
+Event: 3.649 Thread 0x00007f763c723d80 DEOPT UNPACKING pc=0x00007f76299f382f sp=0x00007f76147f4f40 mode 0
+Event: 9.248 Thread 0x00007f763c723d80 DEOPT PACKING pc=0x00007f762a3c1932 sp=0x00007f76147f5820
+Event: 9.248 Thread 0x00007f763c723d80 DEOPT UNPACKING pc=0x00007f76299f382f sp=0x00007f76147f4c08 mode 0
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (20 events):
+Event: 0.814 Thread 0x00007f763c025db0 Exception <a 'java/lang/ClassNotFoundException'{0x000000008d289550}: ToolBarSeparator> (0x000000008d289550) 
+thrown [src/hotspot/share/classfile/systemDictionary.cpp, line 256]
+Event: 0.814 Thread 0x00007f763c025db0 Exception <a 'java/lang/ClassNotFoundException'{0x000000008d289aa0}: ToolTip> (0x000000008d289aa0) 
+thrown [src/hotspot/share/classfile/systemDictionary.cpp, line 256]
+Event: 0.816 Thread 0x00007f763c025db0 Exception <a 'java/lang/ClassNotFoundException'{0x000000008d28a420}: Tree> (0x000000008d28a420) 
+thrown [src/hotspot/share/classfile/systemDictionary.cpp, line 256]
+Event: 0.816 Thread 0x00007f763c025db0 Exception <a 'java/lang/ClassNotFoundException'{0x000000008d28a918}: Tree> (0x000000008d28a918) 
+thrown [src/hotspot/share/classfile/systemDictionary.cpp, line 256]
+Event: 0.816 Thread 0x00007f763c025db0 Exception <a 'java/lang/ClassNotFoundException'{0x000000008d28ac88}: javax/swing/JTreeCell> (0x000000008d28ac88) 
+thrown [src/hotspot/share/classfile/systemDictionary.cpp, line 256]
+Event: 0.816 Thread 0x00007f763c025db0 Exception <a 'java/lang/ClassNotFoundException'{0x000000008d28af88}: TreeCell> (0x000000008d28af88) 
+thrown [src/hotspot/share/classfile/systemDictionary.cpp, line 256]
+Event: 0.817 Thread 0x00007f763c025db0 Exception <a 'java/lang/ClassNotFoundException'{0x000000008d28b780}: RootPane> (0x000000008d28b780) 
+thrown [src/hotspot/share/classfile/systemDictionary.cpp, line 256]
+Event: 0.821 Thread 0x00007f763c025db0 Exception <a 'java/lang/NoSuchMethodError'{0x000000008d28ef08}: 'void java.lang.invoke.DirectMethodHandle$Holder.invokeSpecial(java.lang.Object, java.lang.Object, java.lang.Object)'> (0x000000008d28ef08) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 0.882 Thread 0x00007f763c025db0 Exception <a 'java/lang/NoSuchMethodError'{0x000000008d2f41b0}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.invokeStatic(java.lang.Object, int, java.lang.Object, java.lang.Object, java.lang.Object, java.lang.Object)'> (0x000000008d2f41b0) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 0.886 Thread 0x00007f763c025db0 Exception <a 'java/lang/NoSuchMethodError'{0x000000008d10a2e0}: 'void java.lang.invoke.DirectMethodHandle$Holder.invokeStatic(java.lang.Object, java.lang.Object)'> (0x000000008d10a2e0) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 0.919 Thread 0x00007f763c025db0 Exception <a 'java/lang/ClassNotFoundException'{0x000000008d1c43c8}: com/sun/swing/internal/plaf/synth/resources/spi/synthProvider> (0x000000008d1c43c8) 
+thrown [src/hotspot/share/classfile/systemDictionary.cpp, line 256]
+Event: 0.920 Thread 0x00007f763c025db0 Exception <a 'java/lang/ClassNotFoundException'{0x000000008d1c7e00}: com/sun/swing/internal/plaf/basic/resources/spi/basicProvider> (0x000000008d1c7e00) 
+thrown [src/hotspot/share/classfile/systemDictionary.cpp, line 256]
+Event: 0.972 Thread 0x00007f763c025db0 Exception <a 'java/lang/NoSuchMethodError'{0x000000008d0e0208}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.invokeInterface(java.lang.Object, java.lang.Object)'> (0x000000008d0e0208) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 1.479 Thread 0x00007f763c6aab80 Implicit null exception at 0x00007f76314b2ef4 to 0x00007f76314b3484
+Event: 1.479 Thread 0x00007f763c6aab80 Implicit null exception at 0x00007f76314af1f4 to 0x00007f76314af7ac
+Event: 1.523 Thread 0x00007f763c6aab80 Exception <a 'java/lang/NoSuchMethodError'{0x000000008d52ad10}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.newInvokeSpecial(java.lang.Object, java.lang.Object, java.lang.Object, int, int, int, int, int)'> (0x000000008d52ad10) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 1.530 Thread 0x00007f763c025db0 Exception <a 'java/lang/NoSuchMethodError'{0x000000008d545180}: 'void java.lang.invoke.DirectMethodHandle$Holder.invokeStatic(java.lang.Object, java.lang.Object, java.lang.Object)'> (0x000000008d545180) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 1.829 Thread 0x00007f763c025db0 Implicit null exception at 0x00007f76314cc3da to 0x00007f76314cc720
+Event: 1.945 Thread 0x00007f763c025db0 Exception <a 'java/lang/NoSuchMethodError'{0x0000000086e8f8b8}: 'void java.lang.invoke.DirectMethodHandle$Holder.invokeStaticInit(java.lang.Object)'> (0x0000000086e8f8b8) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 2.716 Thread 0x00007f763c025db0 Exception <a 'java/lang/ClassNotFoundException'{0x0000000086a79d50}: sun/util/logging/resources/spi/loggingProvider> (0x0000000086a79d50) 
+thrown [src/hotspot/share/classfile/systemDictionary.cpp, line 256]
+
+VM Operations (20 events):
+Event: 8.064 Executing VM operation: HandshakeAllThreads
+Event: 8.064 Executing VM operation: HandshakeAllThreads done
+Event: 9.064 Executing VM operation: Cleanup
+Event: 9.064 Executing VM operation: Cleanup done
+Event: 10.064 Executing VM operation: Cleanup
+Event: 10.065 Executing VM operation: Cleanup done
+Event: 13.065 Executing VM operation: Cleanup
+Event: 13.065 Executing VM operation: Cleanup done
+Event: 14.065 Executing VM operation: Cleanup
+Event: 14.065 Executing VM operation: Cleanup done
+Event: 15.065 Executing VM operation: Cleanup
+Event: 15.065 Executing VM operation: Cleanup done
+Event: 27.066 Executing VM operation: Cleanup
+Event: 27.066 Executing VM operation: Cleanup done
+Event: 31.067 Executing VM operation: Cleanup
+Event: 31.067 Executing VM operation: Cleanup done
+Event: 36.067 Executing VM operation: Cleanup
+Event: 36.068 Executing VM operation: Cleanup done
+Event: 39.068 Executing VM operation: Cleanup
+Event: 39.068 Executing VM operation: Cleanup done
+
+Events (20 events):
+Event: 8.063 loading class javax/swing/JApplet
+Event: 8.064 loading class javax/swing/JApplet done
+Event: 8.064 loading class javax/swing/Popup$HeavyWeightWindow
+Event: 8.064 loading class sun/awt/ModalExclude
+Event: 8.064 loading class sun/awt/ModalExclude done
+Event: 8.064 loading class javax/swing/Popup$HeavyWeightWindow done
+Event: 8.064 loading class javax/swing/PopupFactory$LightWeightPopup
+Event: 8.065 loading class javax/swing/PopupFactory$ContainerPopup
+Event: 8.065 loading class javax/swing/Popup
+Event: 8.065 loading class javax/swing/Popup done
+Event: 8.065 loading class javax/swing/PopupFactory$ContainerPopup done
+Event: 8.065 loading class javax/swing/PopupFactory$LightWeightPopup done
+Event: 14.812 loading class java/awt/LightweightDispatcher$2
+Event: 14.812 loading class java/awt/LightweightDispatcher$2 done
+Event: 30.317 Thread 0x00005611325ba110 Thread added: 0x00005611325ba110
+Event: 30.317 Protecting memory [0x00007f76155fe000,0x00007f7615602000] with protection modes 0
+Event: 30.321 Thread 0x00005611325ba110 Thread exited: 0x00005611325ba110
+Event: 38.322 Thread 0x00005611325ba110 Thread added: 0x00005611325ba110
+Event: 38.323 Protecting memory [0x00007f76155fe000,0x00007f7615602000] with protection modes 0
+Event: 38.329 Thread 0x00005611325ba110 Thread exited: 0x00005611325ba110
+
+
+Dynamic libraries:
+85a00000-87000000 rw-p 00000000 00:00 0 
+87000000-8d300000 ---p 00000000 00:00 0 
+8d300000-8d400000 rw-p 00000000 00:00 0 
+8d400000-8d500000 ---p 00000000 00:00 0 
+8d500000-8d600000 rw-p 00000000 00:00 0 
+8d600000-100000000 ---p 00000000 00:00 0 
+100000000-100020000 rw-p 00000000 00:00 0 
+100020000-100040000 rw-p 00000000 00:00 0 
+100040000-1000c0000 rw-p 00000000 00:00 0 
+1000c0000-1000e0000 rw-p 00000000 00:00 0 
+1000e0000-100140000 rw-p 00000000 00:00 0 
+100140000-100160000 rw-p 00000000 00:00 0 
+100160000-1001c0000 rw-p 00000000 00:00 0 
+1001c0000-100280000 rw-p 00000000 00:00 0 
+100280000-1002c0000 rw-p 00000000 00:00 0 
+1002c0000-100300000 rw-p 00000000 00:00 0 
+100300000-140000000 ---p 00000000 00:00 0 
+5611134d2000-5611134d3000 r--p 00000000 08:05 1842371                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/bin/java
+5611134d3000-5611134d4000 r-xp 00001000 08:05 1842371                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/bin/java
+5611134d4000-5611134d5000 r--p 00002000 08:05 1842371                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/bin/java
+5611134d5000-5611134d6000 r--p 00002000 08:05 1842371                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/bin/java
+5611134d6000-5611134d7000 rw-p 00003000 08:05 1842371                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/bin/java
+561132591000-5611325d9000 rw-p 00000000 00:00 0                          [heap]
+7f75a4000000-7f75a4026000 rw-p 00000000 00:00 0 
+7f75a4026000-7f75a8000000 ---p 00000000 00:00 0 
+7f75a8000000-7f75a8fe0000 rw-p 00000000 00:00 0 
+7f75a8fe0000-7f75ac000000 ---p 00000000 00:00 0 
+7f75af6ff000-7f75af703000 ---p 00000000 00:00 0 
+7f75af703000-7f75af900000 rw-p 00000000 00:00 0 
+7f75af900000-7f75af910000 rw-p 00000000 00:00 0 
+7f75af910000-7f75af940000 ---p 00000000 00:00 0 
+7f75af940000-7f75af970000 rw-p 00000000 00:00 0 
+7f75af970000-7f75af980000 ---p 00000000 00:00 0 
+7f75af980000-7f75afa00000 rw-p 00000000 00:00 0 
+7f75afa00000-7f75b0000000 ---p 00000000 00:00 0 
+7f75b0000000-7f75b0021000 rw-p 00000000 00:00 0 
+7f75b0021000-7f75b4000000 ---p 00000000 00:00 0 
+7f75b4000000-7f75b4076000 rw-p 00000000 00:00 0 
+7f75b4076000-7f75b8000000 ---p 00000000 00:00 0 
+7f75b8000000-7f75b8021000 rw-p 00000000 00:00 0 
+7f75b8021000-7f75bc000000 ---p 00000000 00:00 0 
+7f75bc000000-7f75bc021000 rw-p 00000000 00:00 0 
+7f75bc021000-7f75c0000000 ---p 00000000 00:00 0 
+7f75c0000000-7f75c0021000 rw-p 00000000 00:00 0 
+7f75c0021000-7f75c4000000 ---p 00000000 00:00 0 
+7f75c4000000-7f75c4021000 rw-p 00000000 00:00 0 
+7f75c4021000-7f75c8000000 ---p 00000000 00:00 0 
+7f75c8000000-7f75c81f2000 rw-p 00000000 00:00 0 
+7f75c81f2000-7f75cc000000 ---p 00000000 00:00 0 
+7f75cc000000-7f75cc03c000 rw-p 00000000 00:00 0 
+7f75cc03c000-7f75d0000000 ---p 00000000 00:00 0 
+7f75d0000000-7f75d0021000 rw-p 00000000 00:00 0 
+7f75d0021000-7f75d4000000 ---p 00000000 00:00 0 
+7f75d4000000-7f75d4021000 rw-p 00000000 00:00 0 
+7f75d4021000-7f75d8000000 ---p 00000000 00:00 0 
+7f75d8000000-7f75d8021000 rw-p 00000000 00:00 0 
+7f75d8021000-7f75dc000000 ---p 00000000 00:00 0 
+7f75dc000000-7f75dc021000 rw-p 00000000 00:00 0 
+7f75dc021000-7f75e0000000 ---p 00000000 00:00 0 
+7f75e0000000-7f75e0021000 rw-p 00000000 00:00 0 
+7f75e0021000-7f75e4000000 ---p 00000000 00:00 0 
+7f75e4000000-7f75e4021000 rw-p 00000000 00:00 0 
+7f75e4021000-7f75e8000000 ---p 00000000 00:00 0 
+7f75e8000000-7f75e8799000 rw-p 00000000 00:00 0 
+7f75e8799000-7f75ec000000 ---p 00000000 00:00 0 
+7f75ec000000-7f75ec021000 rw-p 00000000 00:00 0 
+7f75ec021000-7f75f0000000 ---p 00000000 00:00 0 
+7f75f0000000-7f75f0021000 rw-p 00000000 00:00 0 
+7f75f0021000-7f75f4000000 ---p 00000000 00:00 0 
+7f75f4000000-7f75f4fa9000 rw-p 00000000 00:00 0 
+7f75f4fa9000-7f75f8000000 ---p 00000000 00:00 0 
+7f75f8000000-7f75f8021000 rw-p 00000000 00:00 0 
+7f75f8021000-7f75fc000000 ---p 00000000 00:00 0 
+7f75fc000000-7f75fc021000 rw-p 00000000 00:00 0 
+7f75fc021000-7f7600000000 ---p 00000000 00:00 0 
+7f7600000000-7f7600021000 rw-p 00000000 00:00 0 
+7f7600021000-7f7604000000 ---p 00000000 00:00 0 
+7f7604000000-7f7604021000 rw-p 00000000 00:00 0 
+7f7604021000-7f7608000000 ---p 00000000 00:00 0 
+7f7608000000-7f7608021000 rw-p 00000000 00:00 0 
+7f7608021000-7f760c000000 ---p 00000000 00:00 0 
+7f760c000000-7f760c021000 rw-p 00000000 00:00 0 
+7f760c021000-7f7610000000 ---p 00000000 00:00 0 
+7f7610000000-7f7610021000 rw-p 00000000 00:00 0 
+7f7610021000-7f7614000000 ---p 00000000 00:00 0 
+7f7614081000-7f7614085000 ---p 00000000 00:00 0 
+7f7614085000-7f7614182000 rw-p 00000000 00:00 0 
+7f7614182000-7f76141e4000 r-xp 00000000 08:05 2890964                    /usr/lib/x86_64-linux-gnu/libXt.so.6.0.0
+7f76141e4000-7f76143e4000 ---p 00062000 08:05 2890964                    /usr/lib/x86_64-linux-gnu/libXt.so.6.0.0
+7f76143e4000-7f76143e5000 r--p 00062000 08:05 2890964                    /usr/lib/x86_64-linux-gnu/libXt.so.6.0.0
+7f76143e5000-7f76143ea000 rw-p 00063000 08:05 2890964                    /usr/lib/x86_64-linux-gnu/libXt.so.6.0.0
+7f76143ea000-7f76143eb000 rw-p 00000000 00:00 0 
+7f76143eb000-7f76143f6000 r-xp 00000000 08:05 12321758                   /tmp/libJNativeHook-2.0.1.so
+7f76143f6000-7f76145f5000 ---p 0000b000 08:05 12321758                   /tmp/libJNativeHook-2.0.1.so
+7f76145f5000-7f76145f6000 r--p 0000a000 08:05 12321758                   /tmp/libJNativeHook-2.0.1.so
+7f76145f6000-7f76145f7000 rw-p 0000b000 08:05 12321758                   /tmp/libJNativeHook-2.0.1.so
+7f76145f7000-7f76145fb000 ---p 00000000 00:00 0 
+7f76145fb000-7f76146f8000 rw-p 00000000 00:00 0 
+7f76146f8000-7f76146fc000 ---p 00000000 00:00 0 
+7f76146fc000-7f76147f9000 rw-p 00000000 00:00 0 
+7f76147f9000-7f76147fd000 ---p 00000000 00:00 0 
+7f76147fd000-7f76148fa000 rw-p 00000000 00:00 0 
+7f76148fa000-7f76148fb000 ---p 00000000 00:00 0 
+7f76148fb000-7f76149fc000 rw-p 00000000 00:00 0 
+7f76149fc000-7f76149fd000 ---p 00000000 00:00 0 
+7f76149fd000-7f7614afe000 rw-p 00000000 00:00 0 
+7f7614afe000-7f7614aff000 ---p 00000000 00:00 0 
+7f7614aff000-7f7614c40000 rw-p 00000000 00:00 0 
+7f7614c40000-7f7614c80000 rw-p 00000000 00:00 0 
+7f7614c80000-7f7614d00000 rw-p 00000000 00:00 0 
+7f7614d00000-7f7615000000 rw-p 00000000 00:00 0 
+7f7615000000-7f7615020000 rw-p 00000000 00:00 0 
+7f7615020000-7f7615040000 rw-p 00000000 00:00 0 
+7f7615040000-7f7615080000 rw-p 00000000 00:00 0 
+7f7615080000-7f7615100000 rw-p 00000000 00:00 0 
+7f7615100000-7f7615300000 rw-p 00000000 00:00 0 
+7f7615300000-7f7615380000 rw-p 00000000 00:00 0 
+7f7615380000-7f7615400000 rw-p 00000000 00:00 0 
+7f7615449000-7f7615454000 r--s 00000000 08:05 393380                     /var/cache/fontconfig/5e18047c-b951-4e35-9771-2350a5843270-le64.cache-7
+7f7615454000-7f7615460000 r--s 00000000 08:05 407303                     /var/cache/fontconfig/1c4d11bb-9b66-418c-90ba-721fde0ab619-le64.cache-7
+7f7615460000-7f7615466000 r--s 00000000 08:05 393476                     /var/cache/fontconfig/da260d10-46f5-4a52-ba9d-953e91b30de8-le64.cache-7
+7f7615466000-7f7615467000 r--s 00000000 08:05 393405                     /var/cache/fontconfig/725fdc72-9771-468e-84e3-94a2c9fae04a-le64.cache-7
+7f7615467000-7f761546b000 r--s 00000000 08:05 409840                     /var/cache/fontconfig/babb8dec-6889-41a0-ac5f-2ea00f8299cf-le64.cache-7
+7f761546b000-7f7615481000 r--s 00000000 08:05 393296                     /var/cache/fontconfig/01496f2b-0cb8-4926-a79c-76933fe012b3-le64.cache-7
+7f7615481000-7f7615482000 r--s 00000000 08:05 393487                     /var/cache/fontconfig/e8e285de-1786-4324-a504-e7efa5a9923f-le64.cache-7
+7f7615482000-7f7615483000 r--s 00000000 08:05 393322                     /var/cache/fontconfig/1ee47de9-2e27-47e6-8ace-4422a0948b29-le64.cache-7
+7f7615483000-7f7615485000 r--s 00000000 08:05 393350                     /var/cache/fontconfig/466e468e-03da-4f11-b66c-dfcd9d9d2982-le64.cache-7
+7f7615485000-7f7615486000 r--s 00000000 08:05 393364                     /var/cache/fontconfig/50ed1ac4-0e06-4bab-8906-d532e0894218-le64.cache-7
+7f7615486000-7f7615488000 r--s 00000000 08:05 393354                     /var/cache/fontconfig/49af6dd2-d8b4-41de-a9ca-164c51ed47f8-le64.cache-7
+7f7615488000-7f761548a000 r--s 00000000 08:05 393437                     /var/cache/fontconfig/a64514ca-d48d-4336-8d1f-e2e4828260bf-le64.cache-7
+7f761548a000-7f761548b000 r--s 00000000 08:05 395651                     /var/cache/fontconfig/0ec7f47c-ba3a-4f84-8e33-b51a93db0a6f-le64.cache-7
+7f761548b000-7f761548d000 r--s 00000000 08:05 393465                     /var/cache/fontconfig/d419665c-b5e9-4568-85a5-da2637315bc6-le64.cache-7
+7f761548d000-7f7615492000 r--s 00000000 08:05 393462                     /var/cache/fontconfig/d1d9f9a9-c4de-4d80-aa2c-b5c89c1e8da7-le64.cache-7
+7f7615492000-7f7615496000 r--s 00000000 08:05 409836                     /var/cache/fontconfig/d7cc7e62-6b05-44a3-b976-ccbb777cae26-le64.cache-7
+7f7615496000-7f7615497000 r--s 00000000 08:05 393438                     /var/cache/fontconfig/aa1e1cf0-6896-41f2-89d1-c78e9cf2b57a-le64.cache-7
+7f7615497000-7f7615498000 r--s 00000000 08:05 393311                     /var/cache/fontconfig/0d9173b8-b2ed-461e-9202-cdec1820882e-le64.cache-7
+7f7615498000-7f7615499000 r--s 00000000 08:05 393453                     /var/cache/fontconfig/c50f4f0c-7823-4dbe-b8bf-2c90e97e6258-le64.cache-7
+7f7615499000-7f761549a000 r--s 00000000 08:05 393303                     /var/cache/fontconfig/09a32446-fa06-415d-9568-30a88efce8d3-le64.cache-7
+7f761549a000-7f761549b000 r--s 00000000 08:05 393426                     /var/cache/fontconfig/9ba9325f-ab9c-4dde-9fb3-4a18cee7cd53-le64.cache-7
+7f761549b000-7f761549c000 r--s 00000000 08:05 393452                     /var/cache/fontconfig/c4a020df-e6c5-41ab-b36f-1c75d6dda204-le64.cache-7
+7f761549c000-7f761549d000 r--s 00000000 08:05 393499                     /var/cache/fontconfig/fcf7a424-c452-4172-80ea-b2a56f199625-le64.cache-7
+7f761549d000-7f76154a2000 r--s 00000000 08:05 393413                     /var/cache/fontconfig/819e6391-18ae-47ba-8425-987aacbb3aa2-le64.cache-7
+7f76154a2000-7f76154b5000 r--s 00000000 08:05 393429                     /var/cache/fontconfig/9e5b5ccd-f5eb-4570-a7a2-ec1cf7e9b7f7-le64.cache-7
+7f76154b8000-7f76154bd000 r--p 00000000 08:05 2890908                    /usr/lib/x86_64-linux-gnu/libICE.so.6.3.0
+7f76154bd000-7f76154cc000 r-xp 00005000 08:05 2890908                    /usr/lib/x86_64-linux-gnu/libICE.so.6.3.0
+7f76154cc000-7f76154d1000 r--p 00014000 08:05 2890908                    /usr/lib/x86_64-linux-gnu/libICE.so.6.3.0
+7f76154d1000-7f76154d2000 r--p 00018000 08:05 2890908                    /usr/lib/x86_64-linux-gnu/libICE.so.6.3.0
+7f76154d2000-7f76154d3000 rw-p 00019000 08:05 2890908                    /usr/lib/x86_64-linux-gnu/libICE.so.6.3.0
+7f76154d3000-7f76154d6000 rw-p 00000000 00:00 0 
+7f76154d6000-7f76154d8000 r--p 00000000 08:05 2890916                    /usr/lib/x86_64-linux-gnu/libSM.so.6.0.1
+7f76154d8000-7f76154dd000 r-xp 00002000 08:05 2890916                    /usr/lib/x86_64-linux-gnu/libSM.so.6.0.1
+7f76154dd000-7f76154df000 r--p 00007000 08:05 2890916                    /usr/lib/x86_64-linux-gnu/libSM.so.6.0.1
+7f76154df000-7f76154e0000 r--p 00008000 08:05 2890916                    /usr/lib/x86_64-linux-gnu/libSM.so.6.0.1
+7f76154e0000-7f76154e1000 rw-p 00009000 08:05 2890916                    /usr/lib/x86_64-linux-gnu/libSM.so.6.0.1
+7f76154e1000-7f76154e4000 r--p 00000000 08:05 2891477                    /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f76154e4000-7f76154f6000 r-xp 00003000 08:05 2891477                    /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f76154f6000-7f76154fa000 r--p 00015000 08:05 2891477                    /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f76154fa000-7f76154fb000 r--p 00018000 08:05 2891477                    /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f76154fb000-7f76154fc000 rw-p 00019000 08:05 2891477                    /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f76154fc000-7f76154fd000 ---p 00000000 00:00 0 
+7f76154fd000-7f76155fe000 rw-p 00000000 00:00 0 
+7f76155fe000-7f7615602000 ---p 00000000 00:00 0 
+7f7615602000-7f76156ff000 rw-p 00000000 00:00 0 
+7f76156ff000-7f7615703000 ---p 00000000 00:00 0 
+7f7615703000-7f7615a00000 rw-p 00000000 00:00 0 
+7f7615a00000-7f7615a20000 rw-p 00000000 00:00 0 
+7f7615a20000-7f7615a40000 rw-p 00000000 00:00 0 
+7f7615a40000-7f7615a80000 rw-p 00000000 00:00 0 
+7f7615a80000-7f7615b00000 rw-p 00000000 00:00 0 
+7f7615b00000-7f7615d00000 rw-p 00000000 00:00 0 
+7f7615d00000-7f7615e00000 rw-p 00000000 00:00 0 
+7f7615e00000-7f7615f00000 rw-p 00000000 00:00 0 
+7f7615f00000-7f7618000000 rw-p 00000000 00:00 0 
+7f7618000000-7f7618021000 rw-p 00000000 00:00 0 
+7f7618021000-7f761c000000 ---p 00000000 00:00 0 
+7f761c000000-7f761c021000 rw-p 00000000 00:00 0 
+7f761c021000-7f7620000000 ---p 00000000 00:00 0 
+7f7620000000-7f7620021000 rw-p 00000000 00:00 0 
+7f7620021000-7f7624000000 ---p 00000000 00:00 0 
+7f7624000000-7f7624001000 r--s 00000000 08:05 393439                     /var/cache/fontconfig/ab8ced37-040b-43c2-a8f1-39b2e2e53fad-le64.cache-7
+7f7624001000-7f7624002000 r--s 00000000 08:05 393343                     /var/cache/fontconfig/3a7ea176-4972-44da-aae8-851e27b8d6c9-le64.cache-7
+7f7624002000-7f7624003000 r--s 00000000 08:05 393418                     /var/cache/fontconfig/93cdfdf3-e838-45c9-889f-fdefcf762a33-le64.cache-7
+7f7624003000-7f7624004000 r--s 00000000 08:05 393390                     /var/cache/fontconfig/6641d2f4-7ddb-42c1-b955-6874fb69aa7a-le64.cache-7
+7f7624004000-7f762400b000 r--s 00000000 08:05 393502                     /var/cache/fontconfig/feabc5fa-ab72-458e-8c0a-d931c686a2d7-le64.cache-7
+7f762400b000-7f762400c000 r--s 00000000 08:05 393488                     /var/cache/fontconfig/e9416b11-4117-4124-b91b-d89e12e75dae-le64.cache-7
+7f762400c000-7f7624012000 r--s 00000000 08:05 393304                     /var/cache/fontconfig/0b92ef5e-8818-4f82-a111-e67f2bb65d16-le64.cache-7
+7f7624012000-7f7624016000 r--s 00000000 08:05 393461                     /var/cache/fontconfig/cd12dc59-c886-4a74-a441-50138fdad542-le64.cache-7
+7f762403d000-7f7624044000 r--s 00000000 08:05 3541364                    /usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache
+7f7624044000-7f7624048000 ---p 00000000 00:00 0 
+7f7624048000-7f7624145000 rw-p 00000000 00:00 0 
+7f7624145000-7f7624149000 ---p 00000000 00:00 0 
+7f7624149000-7f7624246000 rw-p 00000000 00:00 0 
+7f7624246000-7f7624251000 r--s 00000000 08:05 393380                     /var/cache/fontconfig/5e18047c-b951-4e35-9771-2350a5843270-le64.cache-7
+7f7624251000-7f762425d000 r--s 00000000 08:05 407303                     /var/cache/fontconfig/1c4d11bb-9b66-418c-90ba-721fde0ab619-le64.cache-7
+7f762425d000-7f7624263000 r--s 00000000 08:05 393476                     /var/cache/fontconfig/da260d10-46f5-4a52-ba9d-953e91b30de8-le64.cache-7
+7f7624263000-7f7624264000 r--s 00000000 08:05 393405                     /var/cache/fontconfig/725fdc72-9771-468e-84e3-94a2c9fae04a-le64.cache-7
+7f7624264000-7f7624268000 r--s 00000000 08:05 409840                     /var/cache/fontconfig/babb8dec-6889-41a0-ac5f-2ea00f8299cf-le64.cache-7
+7f7624268000-7f762427e000 r--s 00000000 08:05 393296                     /var/cache/fontconfig/01496f2b-0cb8-4926-a79c-76933fe012b3-le64.cache-7
+7f762427e000-7f762427f000 r--s 00000000 08:05 393487                     /var/cache/fontconfig/e8e285de-1786-4324-a504-e7efa5a9923f-le64.cache-7
+7f762427f000-7f7624280000 r--s 00000000 08:05 393322                     /var/cache/fontconfig/1ee47de9-2e27-47e6-8ace-4422a0948b29-le64.cache-7
+7f7624280000-7f7624282000 r--s 00000000 08:05 393350                     /var/cache/fontconfig/466e468e-03da-4f11-b66c-dfcd9d9d2982-le64.cache-7
+7f7624282000-7f7624283000 r--s 00000000 08:05 393364                     /var/cache/fontconfig/50ed1ac4-0e06-4bab-8906-d532e0894218-le64.cache-7
+7f7624283000-7f7624285000 r--s 00000000 08:05 393354                     /var/cache/fontconfig/49af6dd2-d8b4-41de-a9ca-164c51ed47f8-le64.cache-7
+7f7624285000-7f7624287000 r--s 00000000 08:05 393437                     /var/cache/fontconfig/a64514ca-d48d-4336-8d1f-e2e4828260bf-le64.cache-7
+7f7624287000-7f7624288000 r--s 00000000 08:05 395651                     /var/cache/fontconfig/0ec7f47c-ba3a-4f84-8e33-b51a93db0a6f-le64.cache-7
+7f7624288000-7f762428a000 r--s 00000000 08:05 393465                     /var/cache/fontconfig/d419665c-b5e9-4568-85a5-da2637315bc6-le64.cache-7
+7f762428a000-7f762428f000 r--s 00000000 08:05 393462                     /var/cache/fontconfig/d1d9f9a9-c4de-4d80-aa2c-b5c89c1e8da7-le64.cache-7
+7f762428f000-7f7624293000 r--s 00000000 08:05 409836                     /var/cache/fontconfig/d7cc7e62-6b05-44a3-b976-ccbb777cae26-le64.cache-7
+7f7624293000-7f7624294000 r--s 00000000 08:05 393438                     /var/cache/fontconfig/aa1e1cf0-6896-41f2-89d1-c78e9cf2b57a-le64.cache-7
+7f7624294000-7f7624295000 r--s 00000000 08:05 393311                     /var/cache/fontconfig/0d9173b8-b2ed-461e-9202-cdec1820882e-le64.cache-7
+7f7624295000-7f7624296000 r--s 00000000 08:05 393453                     /var/cache/fontconfig/c50f4f0c-7823-4dbe-b8bf-2c90e97e6258-le64.cache-7
+7f7624296000-7f7624297000 r--s 00000000 08:05 393303                     /var/cache/fontconfig/09a32446-fa06-415d-9568-30a88efce8d3-le64.cache-7
+7f7624297000-7f7624298000 r--s 00000000 08:05 393426                     /var/cache/fontconfig/9ba9325f-ab9c-4dde-9fb3-4a18cee7cd53-le64.cache-7
+7f7624298000-7f7624299000 r--s 00000000 08:05 393452                     /var/cache/fontconfig/c4a020df-e6c5-41ab-b36f-1c75d6dda204-le64.cache-7
+7f7624299000-7f762429a000 r--s 00000000 08:05 393499                     /var/cache/fontconfig/fcf7a424-c452-4172-80ea-b2a56f199625-le64.cache-7
+7f762429a000-7f762429b000 r--s 00000000 08:05 393439                     /var/cache/fontconfig/ab8ced37-040b-43c2-a8f1-39b2e2e53fad-le64.cache-7
+7f762429b000-7f762429c000 r--s 00000000 08:05 393343                     /var/cache/fontconfig/3a7ea176-4972-44da-aae8-851e27b8d6c9-le64.cache-7
+7f762429c000-7f762429d000 r--s 00000000 08:05 393418                     /var/cache/fontconfig/93cdfdf3-e838-45c9-889f-fdefcf762a33-le64.cache-7
+7f762429d000-7f762429e000 r--s 00000000 08:05 393390                     /var/cache/fontconfig/6641d2f4-7ddb-42c1-b955-6874fb69aa7a-le64.cache-7
+7f762429e000-7f76242a3000 r--s 00000000 08:05 393413                     /var/cache/fontconfig/819e6391-18ae-47ba-8425-987aacbb3aa2-le64.cache-7
+7f76242a3000-7f76242aa000 r--s 00000000 08:05 393502                     /var/cache/fontconfig/feabc5fa-ab72-458e-8c0a-d931c686a2d7-le64.cache-7
+7f76242aa000-7f76242ab000 r--s 00000000 08:05 393488                     /var/cache/fontconfig/e9416b11-4117-4124-b91b-d89e12e75dae-le64.cache-7
+7f76242ab000-7f76242ac000 r--s 00000000 08:05 393371                     /var/cache/fontconfig/5695ca1e-0dfa-4938-b7eb-de237bd5f840-le64.cache-7
+7f76242ac000-7f76242b2000 r--s 00000000 08:05 393304                     /var/cache/fontconfig/0b92ef5e-8818-4f82-a111-e67f2bb65d16-le64.cache-7
+7f76242b2000-7f76242c5000 r--s 00000000 08:05 393429                     /var/cache/fontconfig/9e5b5ccd-f5eb-4570-a7a2-ec1cf7e9b7f7-le64.cache-7
+7f76242c5000-7f76242c9000 r--s 00000000 08:05 393461                     /var/cache/fontconfig/cd12dc59-c886-4a74-a441-50138fdad542-le64.cache-7
+7f76242c9000-7f76242ca000 r--s 00000000 08:05 393335                     /var/cache/fontconfig/3143b314-a454-4a06-8a91-cd94f3972796-le64.cache-7
+7f76242ca000-7f76242cb000 r--s 00000000 08:05 393484                     /var/cache/fontconfig/e3ce8400-7161-4a4c-832e-3a9f60ab89da-le64.cache-7
+7f76242cb000-7f76242cc000 r--s 00000000 08:05 393344                     /var/cache/fontconfig/3bdbea79-3fe7-4414-9cf2-92ce5d5607be-le64.cache-7
+7f76242cc000-7f76242cd000 r--s 00000000 08:05 393490                     /var/cache/fontconfig/ed8545d7-7dc3-480c-8bbf-edd1fabaa445-le64.cache-7
+7f76242cd000-7f76242d0000 r--s 00000000 08:05 393297                     /var/cache/fontconfig/02bc2b4e-d4b1-4c77-b2e3-cec6a2d5520a-le64.cache-7
+7f76242d0000-7f76242dc000 r--s 00000000 08:05 404595                     /var/cache/fontconfig/61ba1c3e-3485-420c-9f5e-372425fdb6bc-le64.cache-7
+7f76242dc000-7f76242dd000 r--s 00000000 08:05 393371                     /var/cache/fontconfig/5695ca1e-0dfa-4938-b7eb-de237bd5f840-le64.cache-7
+7f76242dd000-7f76242de000 r--s 00000000 08:05 393335                     /var/cache/fontconfig/3143b314-a454-4a06-8a91-cd94f3972796-le64.cache-7
+7f76242de000-7f76242df000 r--s 00000000 08:05 393484                     /var/cache/fontconfig/e3ce8400-7161-4a4c-832e-3a9f60ab89da-le64.cache-7
+7f76242df000-7f76242e0000 r--s 00000000 08:05 393344                     /var/cache/fontconfig/3bdbea79-3fe7-4414-9cf2-92ce5d5607be-le64.cache-7
+7f76242e0000-7f76242e1000 r--s 00000000 08:05 393490                     /var/cache/fontconfig/ed8545d7-7dc3-480c-8bbf-edd1fabaa445-le64.cache-7
+7f76242e1000-7f76242e4000 r--s 00000000 08:05 393297                     /var/cache/fontconfig/02bc2b4e-d4b1-4c77-b2e3-cec6a2d5520a-le64.cache-7
+7f76242e4000-7f76242e6000 r--s 00000000 08:05 393403                     /var/cache/fontconfig/7111f99e-e629-4c25-a113-b52368b00ad6-le64.cache-7
+7f76242e6000-7f76242e9000 r--s 00000000 08:05 393450                     /var/cache/fontconfig/c19814c6-3fe7-4cbd-b00f-6c5caa611b24-le64.cache-7
+7f76242e9000-7f76242ea000 r--s 00000000 08:05 393397                     /var/cache/fontconfig/6c072f89-b5ea-4b52-9dda-d17f2a9daa0f-le64.cache-7
+7f76242ea000-7f76242f6000 r--s 00000000 08:05 404595                     /var/cache/fontconfig/61ba1c3e-3485-420c-9f5e-372425fdb6bc-le64.cache-7
+7f76242f6000-7f76242f7000 r--s 00000000 08:05 393423                     /var/cache/fontconfig/961e0d14-e891-4af1-b38a-87ca377f3749-le64.cache-7
+7f76242f7000-7f7624305000 r--s 00000000 08:05 393419                     /var/cache/fontconfig/953233bf-65de-43c2-9ad0-ba99d88df0c0-le64.cache-7
+7f7624305000-7f7624315000 r--s 00000000 08:05 393385                     /var/cache/fontconfig/6209a900-ecc9-4b19-95c1-9c9ae84f65ed-le64.cache-7
+7f7624315000-7f7624317000 r--p 00000000 08:05 2890942                    /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
+7f7624317000-7f762431a000 r-xp 00002000 08:05 2890942                    /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
+7f762431a000-7f762431b000 r--p 00005000 08:05 2890942                    /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
+7f762431b000-7f762431c000 r--p 00005000 08:05 2890942                    /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
+7f762431c000-7f762431d000 rw-p 00006000 08:05 2890942                    /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
+7f762431d000-7f7624320000 r--p 00000000 08:05 2890934                    /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
+7f7624320000-7f7624326000 r-xp 00003000 08:05 2890934                    /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
+7f7624326000-7f7624328000 r--p 00009000 08:05 2890934                    /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
+7f7624328000-7f7624329000 r--p 0000a000 08:05 2890934                    /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
+7f7624329000-7f762432a000 rw-p 0000b000 08:05 2890934                    /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
+7f762432a000-7f762432b000 r--p 00000000 08:05 2890950                    /usr/lib/x86_64-linux-gnu/libXinerama.so.1.0.0
+7f762432b000-7f762432c000 r-xp 00001000 08:05 2890950                    /usr/lib/x86_64-linux-gnu/libXinerama.so.1.0.0
+7f762432c000-7f762432d000 r--p 00002000 08:05 2890950                    /usr/lib/x86_64-linux-gnu/libXinerama.so.1.0.0
+7f762432d000-7f762432e000 r--p 00002000 08:05 2890950                    /usr/lib/x86_64-linux-gnu/libXinerama.so.1.0.0
+7f762432e000-7f762432f000 rw-p 00003000 08:05 2890950                    /usr/lib/x86_64-linux-gnu/libXinerama.so.1.0.0
+7f762432f000-7f7624330000 r--s 00000000 08:05 393460                     /var/cache/fontconfig/cc01e806-2240-48b7-81f0-e7b2f9e04f3c-le64.cache-7
+7f7624330000-7f7624331000 r--s 00000000 08:05 393353                     /var/cache/fontconfig/4837e207-d041-4e20-ade2-2c9b0ab538c8-le64.cache-7
+7f7624331000-7f7624332000 r--s 00000000 08:05 393479                     /var/cache/fontconfig/decf7c08-a59e-4fe0-b5ee-d0ad49e7ad43-le64.cache-7
+7f7624332000-7f7624333000 r--s 00000000 08:05 393382                     /var/cache/fontconfig/5e6020d2-c57a-48de-8fb9-9d7e736320d3-le64.cache-7
+7f7624333000-7f7624334000 r--s 00000000 08:05 393420                     /var/cache/fontconfig/953d5fd2-4b0b-438d-9048-13358cab3f7d-le64.cache-7
+7f7624334000-7f7624335000 r--s 00000000 08:05 393451                     /var/cache/fontconfig/c2243f64-6105-4abc-b7c4-c1461a4c5e99-le64.cache-7
+7f7624335000-7f7624338000 r--s 00000000 08:05 393336                     /var/cache/fontconfig/32acce8e-7942-4479-8d7b-0808f9df3b7f-le64.cache-7
+7f7624338000-7f762433b000 r--s 00000000 08:05 393323                     /var/cache/fontconfig/1f358446-e28c-4dd8-a677-1d10c4f72a9f-le64.cache-7
+7f762433b000-7f762433c000 r--s 00000000 08:05 1877648                    /home/mdi-android-1/.cache/fontconfig/2cffe078-4bd9-4a21-96fa-10f9c45afb5b-le64.cache-7
+7f762433c000-7f762433e000 r--p 00000000 08:05 2884495                    /usr/lib/x86_64-linux-gnu/libuuid.so.1.3.0
+7f762433e000-7f7624342000 r-xp 00002000 08:05 2884495                    /usr/lib/x86_64-linux-gnu/libuuid.so.1.3.0
+7f7624342000-7f7624343000 r--p 00006000 08:05 2884495                    /usr/lib/x86_64-linux-gnu/libuuid.so.1.3.0
+7f7624343000-7f7624344000 r--p 00006000 08:05 2884495                    /usr/lib/x86_64-linux-gnu/libuuid.so.1.3.0
+7f7624344000-7f7624345000 rw-p 00007000 08:05 2884495                    /usr/lib/x86_64-linux-gnu/libuuid.so.1.3.0
+7f7624345000-7f7624346000 r--p 00000000 08:05 1843152                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libextnet.so
+7f7624346000-7f7624347000 r-xp 00001000 08:05 1843152                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libextnet.so
+7f7624347000-7f7624348000 r--p 00002000 08:05 1843152                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libextnet.so
+7f7624348000-7f7624349000 r--p 00002000 08:05 1843152                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libextnet.so
+7f7624349000-7f762434a000 rw-p 00003000 08:05 1843152                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libextnet.so
+7f762434a000-7f762434e000 r--p 00000000 08:05 1843122                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libverify.so
+7f762434e000-7f7624355000 r-xp 00004000 08:05 1843122                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libverify.so
+7f7624355000-7f7624357000 r--p 0000b000 08:05 1843122                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libverify.so
+7f7624357000-7f7624359000 r--p 0000c000 08:05 1843122                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libverify.so
+7f7624359000-7f762435a000 rw-p 0000e000 08:05 1843122                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libverify.so
+7f762435a000-7f762435e000 ---p 00000000 00:00 0 
+7f762435e000-7f762445b000 rw-p 00000000 00:00 0 
+7f762445b000-7f7624460000 r--p 00000000 08:05 2891994                    /usr/lib/x86_64-linux-gnu/libpng16.so.16.37.0
+7f7624460000-7f7624485000 r-xp 00005000 08:05 2891994                    /usr/lib/x86_64-linux-gnu/libpng16.so.16.37.0
+7f7624485000-7f7624491000 r--p 0002a000 08:05 2891994                    /usr/lib/x86_64-linux-gnu/libpng16.so.16.37.0
+7f7624491000-7f7624492000 r--p 00035000 08:05 2891994                    /usr/lib/x86_64-linux-gnu/libpng16.so.16.37.0
+7f7624492000-7f7624493000 rw-p 00036000 08:05 2891994                    /usr/lib/x86_64-linux-gnu/libpng16.so.16.37.0
+7f7624493000-7f762449f000 r--p 00000000 08:05 2885625                    /usr/lib/x86_64-linux-gnu/libfreetype.so.6.17.1
+7f762449f000-7f762451f000 r-xp 0000c000 08:05 2885625                    /usr/lib/x86_64-linux-gnu/libfreetype.so.6.17.1
+7f762451f000-7f7624549000 r--p 0008c000 08:05 2885625                    /usr/lib/x86_64-linux-gnu/libfreetype.so.6.17.1
+7f7624549000-7f762454a000 ---p 000b6000 08:05 2885625                    /usr/lib/x86_64-linux-gnu/libfreetype.so.6.17.1
+7f762454a000-7f7624551000 r--p 000b6000 08:05 2885625                    /usr/lib/x86_64-linux-gnu/libfreetype.so.6.17.1
+7f7624551000-7f7624552000 rw-p 000bd000 08:05 2885625                    /usr/lib/x86_64-linux-gnu/libfreetype.so.6.17.1
+7f7624552000-7f7624558000 r--p 00000000 08:05 1843128                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libfontmanager.so
+7f7624558000-7f76246c7000 r-xp 00006000 08:05 1843128                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libfontmanager.so
+7f76246c7000-7f7624712000 r--p 00175000 08:05 1843128                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libfontmanager.so
+7f7624712000-7f7624713000 ---p 001c0000 08:05 1843128                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libfontmanager.so
+7f7624713000-7f7624715000 r--p 001c0000 08:05 1843128                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libfontmanager.so
+7f7624715000-7f7624716000 rw-p 001c2000 08:05 1843128                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libfontmanager.so
+7f7624716000-7f7624717000 rw-p 00000000 00:00 0 
+7f7624717000-7f762471b000 r--p 00000000 08:05 2891094                    /usr/lib/x86_64-linux-gnu/libbsd.so.0.10.0
+7f762471b000-7f762472a000 r-xp 00004000 08:05 2891094                    /usr/lib/x86_64-linux-gnu/libbsd.so.0.10.0
+7f762472a000-7f762472d000 r--p 00013000 08:05 2891094                    /usr/lib/x86_64-linux-gnu/libbsd.so.0.10.0
+7f762472d000-7f762472e000 ---p 00016000 08:05 2891094                    /usr/lib/x86_64-linux-gnu/libbsd.so.0.10.0
+7f762472e000-7f762472f000 r--p 00016000 08:05 2891094                    /usr/lib/x86_64-linux-gnu/libbsd.so.0.10.0
+7f762472f000-7f7624730000 rw-p 00017000 08:05 2891094                    /usr/lib/x86_64-linux-gnu/libbsd.so.0.10.0
+7f7624730000-7f7624731000 rw-p 00000000 00:00 0 
+7f7624731000-7f762473c000 r--p 00000000 08:05 2892411                    /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+7f762473c000-7f7624750000 r-xp 0000b000 08:05 2892411                    /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+7f7624750000-7f7624759000 r--p 0001f000 08:05 2892411                    /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+7f7624759000-7f762475a000 r--p 00027000 08:05 2892411                    /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+7f762475a000-7f762475b000 rw-p 00028000 08:05 2892411                    /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+7f762475b000-7f7624760000 r-xp 00000000 08:05 2890966                    /usr/lib/x86_64-linux-gnu/libXtst.so.6.1.0
+7f7624760000-7f762495f000 ---p 00005000 08:05 2890966                    /usr/lib/x86_64-linux-gnu/libXtst.so.6.1.0
+7f762495f000-7f7624960000 r--p 00004000 08:05 2890966                    /usr/lib/x86_64-linux-gnu/libXtst.so.6.1.0
+7f7624960000-7f7624961000 rw-p 00005000 08:05 2890966                    /usr/lib/x86_64-linux-gnu/libXtst.so.6.1.0
+7f7624961000-7f762496a000 r-xp 00000000 08:05 2890960                    /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
+7f762496a000-7f7624b69000 ---p 00009000 08:05 2890960                    /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
+7f7624b69000-7f7624b6a000 r--p 00008000 08:05 2890960                    /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
+7f7624b6a000-7f7624b6b000 rw-p 00009000 08:05 2890960                    /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
+7f7624b6b000-7f7624b83000 r--p 00000000 08:05 2884536                    /usr/lib/x86_64-linux-gnu/libX11.so.6.3.0
+7f7624b83000-7f7624c0e000 r-xp 00018000 08:05 2884536                    /usr/lib/x86_64-linux-gnu/libX11.so.6.3.0
+7f7624c0e000-7f7624ca2000 r--p 000a3000 08:05 2884536                    /usr/lib/x86_64-linux-gnu/libX11.so.6.3.0
+7f7624ca2000-7f7624ca3000 ---p 00137000 08:05 2884536                    /usr/lib/x86_64-linux-gnu/libX11.so.6.3.0
+7f7624ca3000-7f7624ca4000 r--p 00137000 08:05 2884536                    /usr/lib/x86_64-linux-gnu/libX11.so.6.3.0
+7f7624ca4000-7f7624ca8000 rw-p 00138000 08:05 2884536                    /usr/lib/x86_64-linux-gnu/libX11.so.6.3.0
+7f7624ca8000-7f7624cb8000 r--p 00000000 08:05 1843127                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libawt_xawt.so
+7f7624cb8000-7f7624cf5000 r-xp 00010000 08:05 1843127                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libawt_xawt.so
+7f7624cf5000-7f7624d06000 r--p 0004d000 08:05 1843127                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libawt_xawt.so
+7f7624d06000-7f7624d07000 ---p 0005e000 08:05 1843127                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libawt_xawt.so
+7f7624d07000-7f7624d08000 r--p 0005e000 08:05 1843127                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libawt_xawt.so
+7f7624d08000-7f7624d0a000 rw-p 0005f000 08:05 1843127                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libawt_xawt.so
+7f7624d0a000-7f7624d0c000 rw-p 00000000 00:00 0 
+7f7624d0c000-7f7624d39000 r--p 00000000 08:05 1843125                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libawt.so
+7f7624d39000-7f7624dbb000 r-xp 0002d000 08:05 1843125                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libawt.so
+7f7624dbb000-7f7624dc8000 r--p 000af000 08:05 1843125                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libawt.so
+7f7624dc8000-7f7624dc9000 r--p 000bb000 08:05 1843125                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libawt.so
+7f7624dc9000-7f7624dd4000 rw-p 000bc000 08:05 1843125                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libawt.so
+7f7624dd4000-7f7624df9000 rw-p 00000000 00:00 0 
+7f7624df9000-7f7624dfd000 ---p 00000000 00:00 0 
+7f7624dfd000-7f7624efa000 rw-p 00000000 00:00 0 
+7f7624efa000-7f7624efb000 ---p 00000000 00:00 0 
+7f7624efb000-7f7624ffc000 rw-p 00000000 00:00 0 
+7f7624ffc000-7f7625000000 ---p 00000000 00:00 0 
+7f7625000000-7f76250fd000 rw-p 00000000 00:00 0 
+7f76250fd000-7f7625101000 ---p 00000000 00:00 0 
+7f7625101000-7f76251fe000 rw-p 00000000 00:00 0 
+7f76251fe000-7f7625202000 ---p 00000000 00:00 0 
+7f7625202000-7f76252ff000 rw-p 00000000 00:00 0 
+7f76252ff000-7f7625303000 ---p 00000000 00:00 0 
+7f7625303000-7f7625800000 rw-p 00000000 00:00 0 
+7f7625800000-7f7625820000 rw-p 00000000 00:00 0 
+7f7625820000-7f7625840000 rw-p 00000000 00:00 0 
+7f7625840000-7f7625880000 rw-p 00000000 00:00 0 
+7f7625880000-7f7625900000 rw-p 00000000 00:00 0 
+7f7625900000-7f7625b00000 rw-p 00000000 00:00 0 
+7f7625b00000-7f7625b20000 rw-p 00000000 00:00 0 
+7f7625b20000-7f7625b40000 rw-p 00000000 00:00 0 
+7f7625b40000-7f7625b80000 rw-p 00000000 00:00 0 
+7f7625b80000-7f7625c00000 rw-p 00000000 00:00 0 
+7f7625c00000-7f7625c03000 r--s 00000000 08:05 393450                     /var/cache/fontconfig/c19814c6-3fe7-4cbd-b00f-6c5caa611b24-le64.cache-7
+7f7625c03000-7f7625c05000 r--p 00000000 08:05 2890948                    /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
+7f7625c05000-7f7625c10000 r-xp 00002000 08:05 2890948                    /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
+7f7625c10000-7f7625c13000 r--p 0000d000 08:05 2890948                    /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
+7f7625c13000-7f7625c14000 r--p 0000f000 08:05 2890948                    /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
+7f7625c14000-7f7625c15000 rw-p 00010000 08:05 2890948                    /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
+7f7625c15000-7f7625c17000 r--s 00000000 08:05 393403                     /var/cache/fontconfig/7111f99e-e629-4c25-a113-b52368b00ad6-le64.cache-7
+7f7625c17000-7f7625c18000 r--s 00000000 08:05 393397                     /var/cache/fontconfig/6c072f89-b5ea-4b52-9dda-d17f2a9daa0f-le64.cache-7
+7f7625c18000-7f7625c19000 r--s 00000000 08:05 393423                     /var/cache/fontconfig/961e0d14-e891-4af1-b38a-87ca377f3749-le64.cache-7
+7f7625c19000-7f7625c1a000 r--s 00000000 08:05 393460                     /var/cache/fontconfig/cc01e806-2240-48b7-81f0-e7b2f9e04f3c-le64.cache-7
+7f7625c1a000-7f7625c1b000 r--s 00000000 08:05 393353                     /var/cache/fontconfig/4837e207-d041-4e20-ade2-2c9b0ab538c8-le64.cache-7
+7f7625c1b000-7f7625c1c000 r--s 00000000 08:05 393479                     /var/cache/fontconfig/decf7c08-a59e-4fe0-b5ee-d0ad49e7ad43-le64.cache-7
+7f7625c1c000-7f7625c2a000 r--s 00000000 08:05 393419                     /var/cache/fontconfig/953233bf-65de-43c2-9ad0-ba99d88df0c0-le64.cache-7
+7f7625c2a000-7f7625c3a000 r--s 00000000 08:05 393385                     /var/cache/fontconfig/6209a900-ecc9-4b19-95c1-9c9ae84f65ed-le64.cache-7
+7f7625c3a000-7f7625c3d000 r--s 00000000 08:05 393336                     /var/cache/fontconfig/32acce8e-7942-4479-8d7b-0808f9df3b7f-le64.cache-7
+7f7625c3d000-7f7625c40000 r--s 00000000 08:05 393323                     /var/cache/fontconfig/1f358446-e28c-4dd8-a677-1d10c4f72a9f-le64.cache-7
+7f7625c40000-7f7625cc9000 rw-p 00000000 00:00 0 
+7f7625cc9000-7f7625e55000 ---p 00000000 00:00 0 
+7f7625e55000-7f7625e59000 rw-p 00000000 00:00 0 
+7f7625e59000-7f7625e5d000 ---p 00000000 00:00 0 
+7f7625e5d000-7f7625e61000 rw-p 00000000 00:00 0 
+7f7625e61000-7f7627b09000 ---p 00000000 00:00 0 
+7f7627b09000-7f7627b61000 rw-p 00000000 00:00 0 
+7f7627b61000-7f7627ced000 ---p 00000000 00:00 0 
+7f7627ced000-7f7627cf1000 rw-p 00000000 00:00 0 
+7f7627cf1000-7f7627cf5000 ---p 00000000 00:00 0 
+7f7627cf5000-7f7627cf9000 rw-p 00000000 00:00 0 
+7f7627cf9000-7f76299a1000 ---p 00000000 00:00 0 
+7f76299a1000-7f7629c11000 rwxp 00000000 00:00 0 
+7f7629c11000-7f7629f32000 ---p 00000000 00:00 0 
+7f7629f32000-7f762a522000 rwxp 00000000 00:00 0 
+7f762a522000-7f7631469000 ---p 00000000 00:00 0 
+7f7631469000-7f76316d9000 rwxp 00000000 00:00 0 
+7f76316d9000-7f76389a1000 ---p 00000000 00:00 0 
+7f76389a1000-7f763c000000 r--s 00000000 08:05 1843098                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/modules
+7f763c000000-7f763c947000 rw-p 00000000 00:00 0 
+7f763c947000-7f7640000000 ---p 00000000 00:00 0 
+7f7640000000-7f7640001000 r--s 00000000 08:05 393382                     /var/cache/fontconfig/5e6020d2-c57a-48de-8fb9-9d7e736320d3-le64.cache-7
+7f7640001000-7f7640003000 r--p 00000000 08:05 2890938                    /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+7f7640003000-7f7640005000 r-xp 00002000 08:05 2890938                    /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+7f7640005000-7f7640007000 r--p 00004000 08:05 2890938                    /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+7f7640007000-7f7640008000 r--p 00005000 08:05 2890938                    /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+7f7640008000-7f7640009000 rw-p 00006000 08:05 2890938                    /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+7f7640009000-7f764000a000 r--p 00000000 08:05 2890927                    /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+7f764000a000-7f764000c000 r-xp 00001000 08:05 2890927                    /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+7f764000c000-7f764000d000 r--p 00003000 08:05 2890927                    /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+7f764000d000-7f764000e000 r--p 00003000 08:05 2890927                    /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+7f764000e000-7f764000f000 rw-p 00004000 08:05 2890927                    /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+7f764000f000-7f7640013000 r--p 00000000 08:05 2890940                    /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+7f7640013000-7f764001e000 r-xp 00004000 08:05 2890940                    /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+7f764001e000-7f7640022000 r--p 0000f000 08:05 2890940                    /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+7f7640022000-7f7640023000 r--p 00012000 08:05 2890940                    /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+7f7640023000-7f7640024000 rw-p 00013000 08:05 2890940                    /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+7f7640024000-7f7640028000 r--p 00000000 08:05 1843120                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libnet.so
+7f7640028000-7f7640036000 r-xp 00004000 08:05 1843120                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libnet.so
+7f7640036000-7f764003a000 r--p 00012000 08:05 1843120                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libnet.so
+7f764003a000-7f764003b000 r--p 00015000 08:05 1843120                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libnet.so
+7f764003b000-7f764003c000 rw-p 00016000 08:05 1843120                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libnet.so
+7f764003c000-7f7640043000 r--p 00000000 08:05 1843121                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libnio.so
+7f7640043000-7f764004c000 r-xp 00007000 08:05 1843121                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libnio.so
+7f764004c000-7f7640050000 r--p 00010000 08:05 1843121                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libnio.so
+7f7640050000-7f7640051000 ---p 00014000 08:05 1843121                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libnio.so
+7f7640051000-7f7640052000 r--p 00014000 08:05 1843121                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libnio.so
+7f7640052000-7f7640053000 rw-p 00015000 08:05 1843121                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libnio.so
+7f7640053000-7f7640057000 ---p 00000000 00:00 0 
+7f7640057000-7f7640154000 rw-p 00000000 00:00 0 
+7f7640154000-7f7640158000 ---p 00000000 00:00 0 
+7f7640158000-7f7640255000 rw-p 00000000 00:00 0 
+7f7640255000-7f7640259000 ---p 00000000 00:00 0 
+7f7640259000-7f7640356000 rw-p 00000000 00:00 0 
+7f7640356000-7f76408c6000 r--p 00000000 08:05 2893034                    /usr/lib/locale/locale-archive
+7f76408c6000-7f76408ca000 ---p 00000000 00:00 0 
+7f76408ca000-7f76409c7000 rw-p 00000000 00:00 0 
+7f76409c7000-7f76409cb000 ---p 00000000 00:00 0 
+7f76409cb000-7f7640ac8000 rw-p 00000000 00:00 0 
+7f7640ac8000-7f7640ac9000 ---p 00000000 00:00 0 
+7f7640ac9000-7f7640bca000 rw-p 00000000 00:00 0 
+7f7640bca000-7f7640bcc000 r--p 00000000 08:05 1843123                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libzip.so
+7f7640bcc000-7f7640bd0000 r-xp 00002000 08:05 1843123                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libzip.so
+7f7640bd0000-7f7640bd2000 r--p 00006000 08:05 1843123                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libzip.so
+7f7640bd2000-7f7640bd3000 r--p 00007000 08:05 1843123                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libzip.so
+7f7640bd3000-7f7640bd4000 rw-p 00008000 08:05 1843123                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libzip.so
+7f7640bd4000-7f7640cf1000 rw-p 00000000 00:00 0 
+7f7640cf1000-7f7640cf2000 ---p 00000000 00:00 0 
+7f7640cf2000-7f7640df3000 rw-p 00000000 00:00 0 
+7f7640df3000-7f7640df4000 ---p 00000000 00:00 0 
+7f7640df4000-7f76412f9000 rw-p 00000000 00:00 0 
+7f76412f9000-7f76412fa000 ---p 00000000 00:00 0 
+7f76412fa000-7f76413fb000 rw-p 00000000 00:00 0 
+7f76413fb000-7f76413fc000 ---p 00000000 00:00 0 
+7f76413fc000-7f76414fd000 rw-p 00000000 00:00 0 
+7f76414fd000-7f76414fe000 ---p 00000000 00:00 0 
+7f76414fe000-7f764164c000 rw-p 00000000 00:00 0 
+7f764164c000-7f764167d000 ---p 00000000 00:00 0 
+7f764167d000-7f764167f000 rw-p 00000000 00:00 0 
+7f764167f000-7f7641a14000 ---p 00000000 00:00 0 
+7f7641a14000-7f7641a1f000 rw-p 00000000 00:00 0 
+7f7641a1f000-7f7641a50000 ---p 00000000 00:00 0 
+7f7641a50000-7f7641a52000 rw-p 00000000 00:00 0 
+7f7641a52000-7f7641de7000 ---p 00000000 00:00 0 
+7f7641de7000-7f7641df2000 rw-p 00000000 00:00 0 
+7f7641df2000-7f7641e23000 ---p 00000000 00:00 0 
+7f7641e23000-7f7641e25000 rw-p 00000000 00:00 0 
+7f7641e25000-7f76421ba000 ---p 00000000 00:00 0 
+7f76421ba000-7f76425c3000 rw-p 00000000 00:00 0 
+7f76425c3000-7f76426a9000 ---p 00000000 00:00 0 
+7f76426a9000-7f76426b5000 rw-p 00000000 00:00 0 
+7f76426b5000-7f7642794000 ---p 00000000 00:00 0 
+7f7642794000-7f7642799000 rw-p 00000000 00:00 0 
+7f7642799000-7f76427a0000 ---p 00000000 00:00 0 
+7f76427a0000-7f76427a3000 r--p 00000000 08:05 2892920                    /usr/lib/x86_64-linux-gnu/libnss_files-2.31.so
+7f76427a3000-7f76427aa000 r-xp 00003000 08:05 2892920                    /usr/lib/x86_64-linux-gnu/libnss_files-2.31.so
+7f76427aa000-7f76427ac000 r--p 0000a000 08:05 2892920                    /usr/lib/x86_64-linux-gnu/libnss_files-2.31.so
+7f76427ac000-7f76427ad000 r--p 0000b000 08:05 2892920                    /usr/lib/x86_64-linux-gnu/libnss_files-2.31.so
+7f76427ad000-7f76427ae000 rw-p 0000c000 08:05 2892920                    /usr/lib/x86_64-linux-gnu/libnss_files-2.31.so
+7f76427ae000-7f76427b4000 rw-p 00000000 00:00 0 
+7f76427b4000-7f76427b5000 r--s 00000000 08:05 393420                     /var/cache/fontconfig/953d5fd2-4b0b-438d-9048-13358cab3f7d-le64.cache-7
+7f76427b5000-7f76427b6000 r--s 00000000 08:05 393451                     /var/cache/fontconfig/c2243f64-6105-4abc-b7c4-c1461a4c5e99-le64.cache-7
+7f76427b6000-7f76427c3000 r--p 00000000 08:05 1843116                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libjava.so
+7f76427c3000-7f76427d5000 r-xp 0000d000 08:05 1843116                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libjava.so
+7f76427d5000-7f76427db000 r--p 0001f000 08:05 1843116                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libjava.so
+7f76427db000-7f76427dc000 ---p 00025000 08:05 1843116                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libjava.so
+7f76427dc000-7f76427dd000 r--p 00025000 08:05 1843116                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libjava.so
+7f76427dd000-7f76427de000 rw-p 00026000 08:05 1843116                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libjava.so
+7f76427de000-7f76427df000 rw-p 00000000 00:00 0 
+7f76427df000-7f76427e3000 ---p 00000000 00:00 0 
+7f76427e3000-7f76428e0000 rw-p 00000000 00:00 0 
+7f76428e0000-7f76428ed000 r--p 00000000 08:05 2892908                    /usr/lib/x86_64-linux-gnu/libm-2.31.so
+7f76428ed000-7f7642994000 r-xp 0000d000 08:05 2892908                    /usr/lib/x86_64-linux-gnu/libm-2.31.so
+7f7642994000-7f7642a2d000 r--p 000b4000 08:05 2892908                    /usr/lib/x86_64-linux-gnu/libm-2.31.so
+7f7642a2d000-7f7642a2e000 r--p 0014c000 08:05 2892908                    /usr/lib/x86_64-linux-gnu/libm-2.31.so
+7f7642a2e000-7f7642a2f000 rw-p 0014d000 08:05 2892908                    /usr/lib/x86_64-linux-gnu/libm-2.31.so
+7f7642a2f000-7f7642a31000 r--p 00000000 08:05 2892958                    /usr/lib/x86_64-linux-gnu/librt-2.31.so
+7f7642a31000-7f7642a35000 r-xp 00002000 08:05 2892958                    /usr/lib/x86_64-linux-gnu/librt-2.31.so
+7f7642a35000-7f7642a37000 r--p 00006000 08:05 2892958                    /usr/lib/x86_64-linux-gnu/librt-2.31.so
+7f7642a37000-7f7642a38000 r--p 00007000 08:05 2892958                    /usr/lib/x86_64-linux-gnu/librt-2.31.so
+7f7642a38000-7f7642a39000 rw-p 00008000 08:05 2892958                    /usr/lib/x86_64-linux-gnu/librt-2.31.so
+7f7642a39000-7f7642c8b000 r--p 00000000 08:05 1843092                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/server/libjvm.so
+7f7642c8b000-7f76439a4000 r-xp 00252000 08:05 1843092                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/server/libjvm.so
+7f76439a4000-7f7643c2f000 r--p 00f6b000 08:05 1843092                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/server/libjvm.so
+7f7643c2f000-7f7643c30000 ---p 011f6000 08:05 1843092                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/server/libjvm.so
+7f7643c30000-7f7643ce9000 r--p 011f6000 08:05 1843092                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/server/libjvm.so
+7f7643ce9000-7f7643d1e000 rw-p 012af000 08:05 1843092                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/server/libjvm.so
+7f7643d1e000-7f7643d7a000 rw-p 00000000 00:00 0 
+7f7643d7a000-7f7643d9c000 r--p 00000000 08:05 2892906                    /usr/lib/x86_64-linux-gnu/libc-2.31.so
+7f7643d9c000-7f7643f14000 r-xp 00022000 08:05 2892906                    /usr/lib/x86_64-linux-gnu/libc-2.31.so
+7f7643f14000-7f7643f62000 r--p 0019a000 08:05 2892906                    /usr/lib/x86_64-linux-gnu/libc-2.31.so
+7f7643f62000-7f7643f66000 r--p 001e7000 08:05 2892906                    /usr/lib/x86_64-linux-gnu/libc-2.31.so
+7f7643f66000-7f7643f68000 rw-p 001eb000 08:05 2892906                    /usr/lib/x86_64-linux-gnu/libc-2.31.so
+7f7643f68000-7f7643f6c000 rw-p 00000000 00:00 0 
+7f7643f6c000-7f7643f6d000 r--p 00000000 08:05 2892907                    /usr/lib/x86_64-linux-gnu/libdl-2.31.so
+7f7643f6d000-7f7643f6f000 r-xp 00001000 08:05 2892907                    /usr/lib/x86_64-linux-gnu/libdl-2.31.so
+7f7643f6f000-7f7643f70000 r--p 00003000 08:05 2892907                    /usr/lib/x86_64-linux-gnu/libdl-2.31.so
+7f7643f70000-7f7643f71000 r--p 00003000 08:05 2892907                    /usr/lib/x86_64-linux-gnu/libdl-2.31.so
+7f7643f71000-7f7643f72000 rw-p 00004000 08:05 2892907                    /usr/lib/x86_64-linux-gnu/libdl-2.31.so
+7f7643f72000-7f7643f78000 r--p 00000000 08:05 2892949                    /usr/lib/x86_64-linux-gnu/libpthread-2.31.so
+7f7643f78000-7f7643f89000 r-xp 00006000 08:05 2892949                    /usr/lib/x86_64-linux-gnu/libpthread-2.31.so
+7f7643f89000-7f7643f8f000 r--p 00017000 08:05 2892949                    /usr/lib/x86_64-linux-gnu/libpthread-2.31.so
+7f7643f8f000-7f7643f90000 r--p 0001c000 08:05 2892949                    /usr/lib/x86_64-linux-gnu/libpthread-2.31.so
+7f7643f90000-7f7643f91000 rw-p 0001d000 08:05 2892949                    /usr/lib/x86_64-linux-gnu/libpthread-2.31.so
+7f7643f91000-7f7643f95000 rw-p 00000000 00:00 0 
+7f7643f95000-7f7643f98000 r--p 00000000 08:05 1843118                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libjli.so
+7f7643f98000-7f7643fa2000 r-xp 00003000 08:05 1843118                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libjli.so
+7f7643fa2000-7f7643fa5000 r--p 0000d000 08:05 1843118                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libjli.so
+7f7643fa5000-7f7643fa6000 ---p 00010000 08:05 1843118                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libjli.so
+7f7643fa6000-7f7643fa7000 r--p 00010000 08:05 1843118                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libjli.so
+7f7643fa7000-7f7643fa8000 rw-p 00011000 08:05 1843118                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libjli.so
+7f7643fa8000-7f7643faa000 r--p 00000000 08:05 2885786                    /usr/lib/x86_64-linux-gnu/libz.so.1.2.11
+7f7643faa000-7f7643fbb000 r-xp 00002000 08:05 2885786                    /usr/lib/x86_64-linux-gnu/libz.so.1.2.11
+7f7643fbb000-7f7643fc1000 r--p 00013000 08:05 2885786                    /usr/lib/x86_64-linux-gnu/libz.so.1.2.11
+7f7643fc1000-7f7643fc2000 ---p 00019000 08:05 2885786                    /usr/lib/x86_64-linux-gnu/libz.so.1.2.11
+7f7643fc2000-7f7643fc3000 r--p 00019000 08:05 2885786                    /usr/lib/x86_64-linux-gnu/libz.so.1.2.11
+7f7643fc3000-7f7643fc4000 rw-p 0001a000 08:05 2885786                    /usr/lib/x86_64-linux-gnu/libz.so.1.2.11
+7f7643fc4000-7f7643fc5000 r--s 00000000 08:05 1877648                    /home/mdi-android-1/.cache/fontconfig/2cffe078-4bd9-4a21-96fa-10f9c45afb5b-le64.cache-7
+7f7643fc5000-7f7643fcd000 rw-s 00000000 08:05 12321743                   /tmp/hsperfdata_mdi-android-1/303475
+7f7643fcd000-7f7643fce000 ---p 00000000 00:00 0 
+7f7643fce000-7f7643fcf000 r--p 00000000 00:00 0 
+7f7643fcf000-7f7643fd3000 r--p 00000000 08:05 1843117                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libjimage.so
+7f7643fd3000-7f7643fe6000 r-xp 00004000 08:05 1843117                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libjimage.so
+7f7643fe6000-7f7643fec000 r--p 00017000 08:05 1843117                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libjimage.so
+7f7643fec000-7f7643fee000 r--p 0001c000 08:05 1843117                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libjimage.so
+7f7643fee000-7f7643fef000 rw-p 0001e000 08:05 1843117                    /home/mdi-android-1/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.5.v20221102-0933/jre/lib/libjimage.so
+7f7643fef000-7f7643ff1000 rw-p 00000000 00:00 0 
+7f7643ff1000-7f7643ff2000 r--p 00000000 08:05 2885757                    /usr/lib/x86_64-linux-gnu/ld-2.31.so
+7f7643ff2000-7f7644015000 r-xp 00001000 08:05 2885757                    /usr/lib/x86_64-linux-gnu/ld-2.31.so
+7f7644015000-7f764401d000 r--p 00024000 08:05 2885757                    /usr/lib/x86_64-linux-gnu/ld-2.31.so
+7f764401d000-7f764401e000 ---p 00000000 00:00 0 
+7f764401e000-7f764401f000 r--p 0002c000 08:05 2885757                    /usr/lib/x86_64-linux-gnu/ld-2.31.so
+7f764401f000-7f7644020000 rw-p 0002d000 08:05 2885757                    /usr/lib/x86_64-linux-gnu/ld-2.31.so
+7f7644020000-7f7644021000 rw-p 00000000 00:00 0 
+7ffc3ceac000-7ffc3cecd000 rw-p 00000000 00:00 0                          [stack]
+7ffc3cf15000-7ffc3cf19000 r--p 00000000 00:00 0                          [vvar]
+7ffc3cf19000-7ffc3cf1b000 r-xp 00000000 00:00 0                          [vdso]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]
+
+
+VM Arguments:
+jvm_args: -Dfile.encoding=UTF-8 -XX:+ShowCodeDetailsInExceptionMessages 
+java_command: mdimessenger.MdiMessenger
+java_class_path (initial): /home/mdi-android-1/Documents/Backup/MDI Messenger/MdiMessenger_1/bin:/home/mdi-android-1/Documents/Backup/MDI Messenger/MdiMessenger_1/lib/jcifs-1.3.17.jar:/home/mdi-android-1/Documents/Backup/MDI Messenger/MdiMessenger_1/lib/JNativeHook.jar:/home/mdi-android-1/Documents/Backup/MDI Messenger/MdiMessenger_1/lib/mysql-connector-java-5.1.26-bin.jar:/home/mdi-android-1/Documents/Backup/MDI Messenger/MdiMessenger_1/lib/swing-layout-1.0.4.jar:/home/mdi-android-1/Documents/Backup/MDI Messenger/MdiMessenger_1/lib/vaadin-combobox-multiselect-1.1.10.jar:/home/mdi-android-1/Documents/Backup/MDI Messenger/MdiMessenger_1/lib/jcalendar-1.3.2.jar:/home/mdi-android-1/Documents/Backup/MDI Messenger/MdiMessenger_1/lib/synthetica.jar:/home/mdi-android-1/Documents/Backup/MDI Messenger/MdiMessenger_1/lib/syntheticaBlueLight.jar:/home/mdi-android-1/Documents/Backup/MDI Messenger/MdiMessenger_1/lib/syntheticaGreenDream.jar:/home/mdi-android-1/Documents/Backup/MDI Messenger/MdiMessenger_1/lib/syntheticaOrangeMetallic.jar:/home/mdi-android-1/Documents/Backup/MDI Messenger/MdiMessenger_1/lib/jide-synthetica.jar
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 3                                         {product} {ergonomic}
+     uint ConcGCThreads                            = 1                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 4                                         {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 1048576                                   {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 130023424                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 2053111808                                {product} {ergonomic}
+   size_t MaxNewSize                               = 1231028224                                {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 1048576                                   {product} {ergonomic}
+   size_t MinHeapSize                              = 8388608                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 5832780                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122912730                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122912730                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+     bool ShowCodeDetailsInExceptionMessages       = true                                   {manageable} {command line}
+   size_t SoftMaxHeapSize                          = 2053111808                             {manageable} {ergonomic}
+     bool UseCompressedClassPointers               = true                           {product lp64_product} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags
+ #1: stderr all=off uptime,level,tags
+
+Environment Variables:
+JAVA_HOME=/usr/local/java/jdk1.7.0_80
+PATH=/home/mdi-android-1/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/local/java/jdk1.7.0_80/bin:/usr/local/java/jdk1.7.0_80/bin
+USERNAME=mdi-android-1
+SHELL=/bin/bash
+DISPLAY=:0
+LANG=en_IN
+
+Signal Handlers:
+   SIGSEGV: crash_handler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO
+    SIGBUS: crash_handler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO
+    SIGFPE: crash_handler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO
+   SIGPIPE: javaSignalHandler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO
+   SIGXFSZ: javaSignalHandler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO
+    SIGILL: crash_handler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO
+   SIGUSR2: SR_handler in libjvm.so, mask=00100000000000000000000000000000, flags=SA_RESTART|SA_SIGINFO
+    SIGHUP: UserHandler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO
+    SIGINT: UserHandler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO
+   SIGTERM: UserHandler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO
+   SIGQUIT: UserHandler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO
+  *** Handler was modified!
+  *** Expected: javaSignalHandler in libjvm.so, mask=11100100110111111111111111111110, flags=SA_RESTART|SA_SIGINFO
+   SIGTRAP: crash_handler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO
+
+
+---------------  S Y S T E M  ---------------
+
+OS:
+DISTRIB_ID=Ubuntu
+DISTRIB_RELEASE=20.04
+DISTRIB_CODENAME=focal
+DISTRIB_DESCRIPTION="Ubuntu 20.04.6 LTS"
+uname: Linux 5.15.0-126-generic #136~20.04.1-Ubuntu SMP Thu Nov 14 16:38:05 UTC 2024 x86_64
+OS uptime: 4 days 23:13 hours
+libc: glibc 2.31 NPTL 2.31 
+rlimit (soft/hard): STACK 8192k/infinity , CORE 0k/infinity , NPROC 30932/30932 , NOFILE 1048576/1048576 , AS infinity/infinity , CPU infinity/infinity , DATA infinity/infinity , FSIZE infinity/infinity , MEMLOCK 65536k/65536k
+load average: 1.31 0.98 0.56
+
+/proc/meminfo:
+MemTotal:        8013228 kB
+MemFree:          580800 kB
+MemAvailable:    4027564 kB
+Buffers:          743956 kB
+Cached:          2891024 kB
+SwapCached:        10244 kB
+Active:          2678460 kB
+Inactive:        4077424 kB
+Active(anon):     497592 kB
+Inactive(anon):  2794484 kB
+Active(file):    2180868 kB
+Inactive(file):  1282940 kB
+Unevictable:       80580 kB
+Mlocked:             128 kB
+SwapTotal:       2097148 kB
+SwapFree:        1648380 kB
+Dirty:               212 kB
+Writeback:             0 kB
+AnonPages:       3194332 kB
+Mapped:           582856 kB
+Shmem:            170828 kB
+KReclaimable:     286016 kB
+Slab:             444852 kB
+SReclaimable:     286016 kB
+SUnreclaim:       158836 kB
+KernelStack:       14876 kB
+PageTables:        36756 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     6103760 kB
+Committed_AS:   10432984 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       33652 kB
+VmallocChunk:          0 kB
+Percpu:             4800 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:         0 kB
+ShmemHugePages:        0 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:      413468 kB
+DirectMap2M:     7860224 kB
+
+/sys/kernel/mm/transparent_hugepage/enabled: always [madvise] never
+/sys/kernel/mm/transparent_hugepage/defrag (defrag/compaction efforts parameter): always defer defer+madvise [madvise] never
+
+Process Memory:
+Virtual Size: 5620956K (peak: 5623060K)
+Resident Set Size: 139824K (peak: 147960K) (anon: 99000K, file: 40824K, shmem: 0K)
+Swapped out: 0K
+C-Heap outstanding allocations: 26264K, retained: 25583K
+glibc malloc tunables: (default)
+
+/proc/sys/kernel/threads-max (system-wide limit on the number of threads): 61865
+/proc/sys/vm/max_map_count (maximum number of memory map areas a process may have): 65530
+/proc/sys/kernel/pid_max (system-wide limit on number of process identifiers): 4194304
+
+container (cgroup) information:
+container_type: cgroupv1
+cpu_cpuset_cpus: 0-3
+cpu_memory_nodes: 0
+active_processor_count: 4
+cpu_quota: no quota
+cpu_period: 100000
+cpu_shares: no shares
+memory_limit_in_bytes: unlimited
+memory_and_swap_limit_in_bytes: unlimited
+memory_soft_limit_in_bytes: unlimited
+memory_usage_in_bytes: 5420212 k
+memory_max_usage_in_bytes: 6698316 k
+maximum number of tasks: unlimited
+current number of tasks: 675
+
+Steal ticks since vm start: 0
+Steal ticks percentage since vm start:  0.000
+
+CPU: total 4 (initial active 4) (2 cores per cpu, 2 threads per core) family 6 model 58 stepping 9 microcode 0x21, cx8, cmov, fxsr, ht, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, tsc, tscinvbit, avx, erms, clmul, vzeroupper, clflush
+CPU Model and flags from /proc/cpuinfo:
+model name	: Intel(R) Core(TM) i3-3220 CPU @ 3.30GHz
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl est tm2 ssse3 cx16 xtpr pdcm pcid sse4_1 sse4_2 popcnt tsc_deadline_timer xsave avx f16c lahf_lm cpuid_fault epb pti ssbd ibrs ibpb stibp fsgsbase smep erms xsaveopt dtherm arat pln pts md_clear flush_l1d
+
+Online cpus: 0-3
+Offline cpus: 
+BIOS frequency limitation: <Not Available>
+Frequency switch latency (ns): 20000
+Available cpu frequencies: <Not Available>
+Current governor: ondemand
+Core performance/turbo boost: <Not Available>
+
+Memory: 4k page, physical 8013228k(580800k free), swap 2097148k(1648380k free)
+Page Sizes: 4k
+
+vm_info: OpenJDK 64-Bit Server VM (17.0.5+8) for linux-amd64 JRE (17.0.5+8), built on Oct 18 2022 00:00:00 by "temurin" with gcc 10.3.0
+
+END.
